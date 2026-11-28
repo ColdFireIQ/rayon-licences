@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIQCq2Wbrlx59hr5nhTffmauXY1XLaW5vCeURGERZKSYchwIgY9x6fWNd1q9Y4M+Gw9MBfrIu3njamzlWBq0raFstimc=
+# rsig=MEYCIQDVziEeDM/qpO7ilMMNgZhp4dVrubUZbQUgwlzN50/IkAIhANEMljD9gZeGtufdDznqyWKJB4J9DUu7ZS+9mz+qnNLc
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=98
-version_name=0.42.2
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.2.apk
-sha256=2e98788bea1b4ed862c1c2c4a6c84648e2064ee0b730cc7aeb04aed24000f013
+version_code=100
+version_name=0.42.4
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.4.apk
+sha256=3af6359218c93fb8af37e6e62356aa6eab43413929f2c9eb00a459a5906beac6
 size=14970428
-published=2026-11-28T19:09:05Z
-notes_en=Bigger and easier to read on the Starray's screen, and fixes.
-notes_fr=Plus grand et plus lisible sur l'écran du Starray, et corrections.
-notes_ar=أكبر وأسهل للقراءة على شاشة ستاراي، وإصلاحات.
-sig=MEYCIQCmwf/mM5GbybuuvTqDLHG5yZz5UOIySgC36xEBRnGWDgIhANwFCleKbwXhL9Fvbf8Acjr5ErpIUy5LoMAGsshR6UJB
+published=2026-11-28T19:16:12Z
+notes_en=Bigger and easier to read on the Starray's screen; updates install by themselves.
+notes_fr=Plus grand et plus lisible sur l'écran du Starray ; les mises à jour s'installent toutes seules.
+notes_ar=أكبر وأسهل للقراءة على شاشة ستاراي؛ التحديثات تُثبَّت تلقائيا.
+sig=MEUCIDNGcR/mHsrAj0ZVSIVHQ0DVpHYai06eDq/zTn+cxxO4AiEAtpVWBggTq+2C98cZPW9J7u6aXj88TZpla8gz0gGa/48=
