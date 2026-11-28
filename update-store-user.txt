@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEYCIQCses6/y1AzZB1zA24TnDrnU1T+BCH0VY+1CeAxfEEweAIhAJ8NqNxxB7m0M2dkRhX0zEwWtF+wMLIrjuHW1L7sRlhj
+# rsig=MEQCIAPP3ojpA5r6XWGaQD+M+OScQMOPU2j6/FYksD/jDsJsAiBmu58AbH1+XS9PGKcBLlKyXtVXmUozNq+QFm/6gzrNbw==
 format=1
 kind=update
 app=dev.coldfire.rayon.store
-version_code=10
-version_name=1.0.9
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.store-user-1.0.9.apk
-sha256=52fe294b537b5a6cd71fc1f804c982f674d2466754e011cd513fcb4660d6fe62
+version_code=11
+version_name=1.0.10
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.store-user-1.0.10.apk
+sha256=ffcb93088fb75f2f121e51976e152a81334d21a394d9ce62c9fb219718fe840e
 size=99670
-published=2026-11-28T18:13:28Z
-notes_en=Shows only the apps made for your car.
-notes_fr=N'affiche que les applis faites pour votre voiture.
-notes_ar=يعرض فقط التطبيقات المخصصة لسيارتك.
-sig=MEQCIH1woymr4UlrmeLqr8TsqPmSYI3H7xWfyJJsk8+cmMV0AiA6xP4gCR0LipTA/Yb3ncby//YB5xKP2kMsCJVlvX5lpA==
+published=2026-11-28T19:08:06Z
+notes_en=Bigger and easier to read on large screens.
+notes_fr=Plus grand et plus lisible sur les grands écrans.
+notes_ar=أكبر وأسهل للقراءة على الشاشات الكبيرة.
+sig=MEUCIQC+sz4oKVcNJps9+7jOj62iuBPJdSRlXjM5xsI38eRA9gIgV/yjWNkXMDUQBkVHBh79LKlBYdCT0hCFMEVlH7e02Kw=
