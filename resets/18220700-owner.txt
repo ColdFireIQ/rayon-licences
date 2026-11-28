@@ -3,7 +3,7 @@ format=1
 kind=owner-reset
 action=owner-reset
 car=18220700
-reset_id=bd4ad927994e2ee3
-issued=2026-11-24T20:44:39Z
-expires=2026-12-01T20:44:39Z
-sig=MEYCIQDJF+bmhqolOH9xJJsVGgHI0z5qdqSFQlTifvZWi2eo5QIhAMhBUf6Sh9nWjqIeZTkZkxzgZJIDjzGbOgRK7KCRuAm6
+reset_id=d44f31729cf37492
+issued=2026-11-28T19:10:19Z
+expires=2026-12-05T19:10:19Z
+sig=MEUCIQDpn7nYleCPzG/fG+B+HnKM1bplay+LXzk25TAThsTflgIgQ6pJyDpDf2nABJMIyAyw7a/CyyssYrSUDyPf8AQXv0g=
