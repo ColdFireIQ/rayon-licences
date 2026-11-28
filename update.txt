@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIAdbIFm2f+14rU4XoyZi9d980fAi3Reu0esO+nNprUXDAiEA9WKXaH6ePsJs1z18uy4HSxH4UuGwyhZ16VoT56ebOFs=
+# rsig=MEMCH1G/q1eFLH/YWbXlghhsRj5X7R4vVXhC6hG+Ohqza6sCIGA1KnsxHxXUngMAABMH/oKgul071RLgfI6wIsyLQG6w
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=95
-version_name=0.41.2
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.41.2.apk
-sha256=0d2025dde6c4928deb0041b22ea7fb1577a397ce2e9367f2f9e4662f682d0be4
-size=9117065
-published=2026-11-27T23:25:37Z
-notes_en=New: a 3D car of your Coolray on the home screen, over your wallpaper (Settings > Wallpapers): drag it to turn it, it opens doors and trunk and lights up with the real car. Choose its colour there.
-notes_fr=Nouveau : une voiture 3D de votre Coolray sur l'écran d'accueil, par-dessus votre fond d'écran (Réglages > Fonds d'écran) : faites-la tourner du doigt, elle ouvre portes et coffre et s'allume comme la vraie voiture. Choisissez sa couleur au même endroit.
-notes_ar=جديد: سيارة 3D لسيارتك Coolray على الشاشة الرئيسية فوق خلفيتك (الإعدادات > الخلفيات): اسحبها لتدويرها، تفتح الأبواب والصندوق وتضيء مثل السيارة الحقيقية. اختر لونها من هناك.
-sig=MEUCICDPalSTeW9y/lelz5LRrgt/YGc7lMAKt3bSra+2z3M1AiEA07XleAHR+q1lH1HETdpMr+RtK25o3AsW0QWIVysrM0w=
+version_code=96
+version_name=0.42.0
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.0.apk
+sha256=31095241ca4ccb8f151fefed4f0e24e6b6e1abb162ed1d5fbfeb05c806af3df8
+size=9130141
+published=2026-11-28T18:13:03Z
+notes_en=Security update: safer updates and phone pairing, the voice assistant locked to your car, the Store shows only apps made for your car, and fixes.
+notes_fr=Mise à jour de sécurité : mises à jour et jumelage du téléphone plus sûrs, assistant vocal lié à votre voiture, le Store ne montre que les applis faites pour votre voiture, et corrections.
+notes_ar=تحديث أمني: تحديثات وربط الهاتف أكثر أمانا، المساعد الصوتي مرتبط بسيارتك، المتجر يعرض فقط التطبيقات المخصصة لسيارتك، وإصلاحات.
+sig=MEYCIQDGIt5OfdshsZ95gN7F+GwbiaRMBB1KoCU8MvlKz0NRdAIhAM9Gr2iTOTal5xhW9hJu25lPye7D0Kw2cetbxLKuauHi
