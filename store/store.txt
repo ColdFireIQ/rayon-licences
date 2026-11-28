@@ -1,4 +1,5 @@
 # RayOn Store catalog. Signed: editing any line breaks it. Change it with hu-license.ps1 -PublishStoreApp.
+# rsig=MEUCIE4/iSBiN7CtrOxwivFD1QHkMVstgjuqx4S8f0X5lTkdAiEAiY5FB9RQCkxrAUxiVTTlNSU+7GfEZPW2XJejFElg1OA=
 format=1
 kind=store
 app=dev.coldfire.rayon.store

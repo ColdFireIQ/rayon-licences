@@ -1,4 +1,5 @@
 # RayOn phone installer kit. Signed: editing any line breaks it.
+# rsig=MEQCICn4ReNNzbFrnRYN2o8heQhyr38V82AalmaurCPQ7Cs9AiBaIPKliHAo6zF7yI/MYxj+wsCnQcSWosAeegFWThZCIA==
 format=1
 kind=kit
 published=2026-11-26T21:16:40Z

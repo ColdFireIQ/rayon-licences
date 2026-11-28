@@ -1,4 +1,5 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
+# rsig=MEUCIQDnUBOpXpyuXKyp/1KtYS3qrkPb0G7vKDlfKWBNokTJHQIgCuvlgWD08nz7ZE/Ywj9QBlNfBoje8LUMHNl3F+2Oku0=
 format=1
 kind=update
 app=dev.coldfire.rayon.remote
