@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEMCH1G/q1eFLH/YWbXlghhsRj5X7R4vVXhC6hG+Ohqza6sCIGA1KnsxHxXUngMAABMH/oKgul071RLgfI6wIsyLQG6w
+# rsig=MEQCIGMJeFuextsmqDhKjefiqAWo+djor6hYEdJ0elTdW6fUAiAs1iSkzpLuXkzXzxP1BEEs3GCYIv4cONGzLiLKhceGTg==
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=96
-version_name=0.42.0
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.0.apk
-sha256=31095241ca4ccb8f151fefed4f0e24e6b6e1abb162ed1d5fbfeb05c806af3df8
-size=9130141
-published=2026-11-28T18:13:03Z
-notes_en=Security update: safer updates and phone pairing, the voice assistant locked to your car, the Store shows only apps made for your car, and fixes.
-notes_fr=Mise à jour de sécurité : mises à jour et jumelage du téléphone plus sûrs, assistant vocal lié à votre voiture, le Store ne montre que les applis faites pour votre voiture, et corrections.
-notes_ar=تحديث أمني: تحديثات وربط الهاتف أكثر أمانا، المساعد الصوتي مرتبط بسيارتك، المتجر يعرض فقط التطبيقات المخصصة لسيارتك، وإصلاحات.
-sig=MEYCIQDGIt5OfdshsZ95gN7F+GwbiaRMBB1KoCU8MvlKz0NRdAIhAM9Gr2iTOTal5xhW9hJu25lPye7D0Kw2cetbxLKuauHi
+version_code=97
+version_name=0.42.1
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.1.apk
+sha256=420c522dd40c825eb9d9ea710d73b362f29afc8d472feb69f9917217b141f9e9
+size=9131117
+published=2026-11-28T19:07:53Z
+notes_en=Fixes.
+notes_fr=Corrections.
+notes_ar=إصلاحات.
+sig=MEQCICvJucoAw07FoE+e7XVoEPtX+sL5rIqIHX4WuCp80rJBAiAkqwMqJYbK98wIc/M2G7OKYNz9CqmZo0pS7qBczzAFKg==
