@@ -1,5 +1,5 @@
 {
-    "version":  41,
+    "version":  42,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -452,27 +452,6 @@
                      "icon_sha256":  "52ec4fa92e64540d108bab1f88d7e0d4f000ce42911b62407174d7a3152adccd"
                  },
                  {
-                     "package":  "dev.coldfire.rayon.dashcam",
-                     "title":  {
-                                   "en":  "RayOn Dashcam",
-                                   "fr":  "RayOn Dashcam",
-                                   "ar":  "RayOn Dashcam"
-                               },
-                     "summary":  {
-                                     "en":  "Four-camera dashcam: loop recording, shock and hard-braking detection, speed, gear, indicators and engine on the video.",
-                                     "fr":  "Dashcam quatre caméras : enregistrement en boucle, détection des chocs et freinages brusques, vitesse, rapport, clignotants et moteur sur la vidéo.",
-                                     "ar":  "كاميرا قيادة بأربع كاميرات: تسجيل متواصل، كشف الصدمات والفرملة القوية، السرعة وناقل الحركة والإشارات والمحرك على الفيديو."
-                                 },
-                     "version_code":  20,
-                     "version_name":  "0.6.2",
-                     "file":  "apps/dev.coldfire.rayon.dashcam-0.6.2.apk",
-                     "sha256":  "ba016e416c13694f017575984c8b7177986ccaf9a5df4a1c56a77d26e0ce68a5",
-                     "size":  199038,
-                     "cars":  "IHU624G",
-                     "icon":  "icons/dev.coldfire.rayon.dashcam.png",
-                     "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
-                 },
-                 {
                      "package":  "dev.coldfire.rayon.garage",
                      "title":  {
                                    "en":  "RayOn Garage",
@@ -513,6 +492,27 @@
                      "cars":  "IHU624G",
                      "icon":  "icons/dev.coldfire.rayon.sound.png",
                      "icon_sha256":  "d33a706a3df624b1574a98e941ee1752ea6cf52abb50185f69636569b5ad8c10"
+                 },
+                 {
+                     "package":  "dev.coldfire.rayon.dashcam",
+                     "title":  {
+                                   "en":  "RayOn Dashcam",
+                                   "fr":  "RayOn Dashcam",
+                                   "ar":  "RayOn Dashcam"
+                               },
+                     "summary":  {
+                                     "en":  "Four-camera dashcam: loop recording, shock and hard-braking detection, speed, gear, indicators and engine on the video.",
+                                     "fr":  "Dashcam quatre caméras : enregistrement en boucle, détection des chocs et freinages brusques, vitesse, rapport, clignotants et moteur sur la vidéo.",
+                                     "ar":  "كاميرا قيادة بأربع كاميرات: تسجيل متواصل، كشف الصدمات والفرملة القوية، السرعة وناقل الحركة والإشارات والمحرك على الفيديو."
+                                 },
+                     "version_code":  21,
+                     "version_name":  "0.6.3",
+                     "file":  "apps/dev.coldfire.rayon.dashcam-0.6.3.apk",
+                     "sha256":  "fe3eade4a976383942a502b0e84203a822ffe00dc6a8932ad9a9be55811fdba0",
+                     "size":  199918,
+                     "cars":  "IHU624G",
+                     "icon":  "icons/dev.coldfire.rayon.dashcam.png",
+                     "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
                  }
              ]
 }
