@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIQDnUBOpXpyuXKyp/1KtYS3qrkPb0G7vKDlfKWBNokTJHQIgCuvlgWD08nz7ZE/Ywj9QBlNfBoje8LUMHNl3F+2Oku0=
+# rsig=MEUCIQDGU3nAnFsTqoMaAQ/Kt6Tls5vvjBgMmwVdwYSZz3oFEwIgBgiP/MKEr6z/FZWWB60GHoTUf3iGP87uPnIG9K8aYRM=
 format=1
 kind=update
 app=dev.coldfire.rayon.remote
-version_code=28
-version_name=0.11.0
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.remote-0.11.0.apk
-sha256=08ebf3adda1147b90ce727d8b5c00499d50e0ede4ce6b48357c0b65de88f07d3
-size=6249346
-published=2026-11-27T23:26:20Z
-notes_en=New: Set up over cable (USB) in Remote help, for a first set-up by cable. Remote help now also finds cars that use port 5556.
-notes_fr=Nouveau : Installer par câble (USB) dans l'assistance à distance, pour une première installation par câble. L'assistance trouve aussi les voitures sur le port 5556.
-notes_ar=جديد: التثبيت عبر الكابل (USB) في المساعدة عن بعد، لأول تثبيت بالكابل. المساعدة تجد أيضا السيارات على المنفذ 5556.
-sig=MEQCIBah/CElUwAQ37mmkui3Rval2c/6Qz2A1tVHWBSJEW26AiADXg+GHfyu/JF2HwHQgj5J3/3XMwzPSLnwVvYIarch3g==
+version_code=30
+version_name=0.12.0
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.remote-0.12.0.apk
+sha256=dd299c78ee9f1c833374373f40ac38a8422f980673b05e3b653d961af27120ac
+size=6256758
+published=2026-11-28T18:14:11Z
+notes_en=Safer pairing with your car and a more reliable cable install.
+notes_fr=Jumelage plus sûr avec votre voiture et installation par câble plus fiable.
+notes_ar=ربط أكثر أمانا مع سيارتك وتثبيت بالكابل أكثر موثوقية.
+sig=MEUCIGguxY1StQ7Jz2iz78co/wAzYXCTfbA+88j0SuNQoUV9AiEAwL/Bz2w+c0g5igV9K6v13LY3ZRumgyY6Wc2xHCe68Yw=
