@@ -1,5 +1,5 @@
 {
-    "version":  47,
+    "version":  48,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -546,9 +546,32 @@
                      "file":  "apps/dev.coldfire.rayon.dashcam.starray-0.6.3-starray.apk",
                      "sha256":  "73353f1f9e837e97228b1e5fa35025ea17522e33ba0358b40e785566e5866288",
                      "size":  244007,
-                     "cars": [ "FX11-A2" ],
+                     "cars":  [
+                                  "FX11-A2"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.dashcam.starray.png",
                      "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
+                 },
+                 {
+                     "package":  "dev.coldfire.rayon.garage.starray",
+                     "title":  {
+                                   "en":  "RayOn Garage",
+                                   "fr":  "RayOn Garage",
+                                   "ar":  "RayOn Garage"
+                               },
+                     "summary":  {
+                                     "en":  "Your car\u0027s maintenance book: oil, filters, brakes, tyres and more, with what is due next by distance and time.",
+                                     "fr":  "Le carnet d\u0027entretien de la voiture : vidange, filtres, freins, pneus et plus, avec ce qui arrive ensuite selon les kilomètres et le temps.",
+                                     "ar":  "دفتر صيانة سيارتك: الزيت والفلاتر والفرامل والعجلات وغيرها، مع ما يحين موعده حسب المسافة والوقت."
+                                 },
+                     "version_code":  5,
+                     "version_name":  "0.3.1-starray",
+                     "file":  "apps/dev.coldfire.rayon.garage.starray-0.3.1-starray.apk",
+                     "sha256":  "e25b7fedfae43179009f6ad5fd8c437d28e516d62318ec33db1b8a6df0ed95a3",
+                     "size":  195391,
+                     "cars": [ "FX11-A2" ],
+                     "icon":  "icons/dev.coldfire.rayon.garage.starray.png",
+                     "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
                  }
              ]
 }
