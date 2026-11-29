@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEYCIQDVziEeDM/qpO7ilMMNgZhp4dVrubUZbQUgwlzN50/IkAIhANEMljD9gZeGtufdDznqyWKJB4J9DUu7ZS+9mz+qnNLc
+# rsig=MEQCIBsXlw9uc2cmnevrLsCOZ7wOpWHfGfnGXi7s/HhkTRwjAiAZ+hfItC2//0XUcxX2R8CkLk5anQobT8Q0LNdNLuDuWQ==
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=100
-version_name=0.42.4
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.4.apk
-sha256=3af6359218c93fb8af37e6e62356aa6eab43413929f2c9eb00a459a5906beac6
-size=14970428
-published=2026-11-28T19:16:12Z
-notes_en=Bigger and easier to read on the Starray's screen; updates install by themselves.
-notes_fr=Plus grand et plus lisible sur l'écran du Starray ; les mises à jour s'installent toutes seules.
-notes_ar=أكبر وأسهل للقراءة على شاشة ستاراي؛ التحديثات تُثبَّت تلقائيا.
-sig=MEUCIDNGcR/mHsrAj0ZVSIVHQ0DVpHYai06eDq/zTn+cxxO4AiEAtpVWBggTq+2C98cZPW9J7u6aXj88TZpla8gz0gGa/48=
+version_code=102
+version_name=0.42.6
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.6.apk
+sha256=3c8ba32f485cc6ea1ef412de78854ccc4650de1d0857a9b9787eaf3d07a02680
+size=15011444
+published=2026-11-29T20:26:45Z
+notes_en=RayOn now comes back by itself after the head unit sleeps: the home card is always there. Apps from RayOn Store install properly. RayOn Dashcam from the Store sets itself up.
+notes_fr=RayOn revient tout seul après la mise en veille : la carte d'accueil est toujours là. Les applis de RayOn Store s'installent correctement. RayOn Dashcam depuis le Store se configure tout seul.
+notes_ar=يعود RayOn تلقائياً بعد سكون الشاشة: بطاقة الشاشة الرئيسية حاضرة دائماً. تطبيقات RayOn Store تُثبَّت بشكل صحيح. RayOn Dashcam من المتجر يُعدّ نفسه تلقائياً.
+sig=MEUCICjhKts+r7rbYSmsmw6bGwtVH1fBevo3MvMr0NDbZjMwAiEA2WlDl/gIQ8yds2fLyMc0+P0nLGay+ZrEAn7ITTM61ok=
