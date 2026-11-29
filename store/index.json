@@ -1,5 +1,5 @@
 {
-    "version":  46,
+    "version":  47,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -546,7 +546,9 @@
                      "file":  "apps/dev.coldfire.rayon.dashcam.starray-0.6.3-starray.apk",
                      "sha256":  "73353f1f9e837e97228b1e5fa35025ea17522e33ba0358b40e785566e5866288",
                      "size":  244007,
-                     "cars": [ "FX11-A2" ]
+                     "cars": [ "FX11-A2" ],
+                     "icon":  "icons/dev.coldfire.rayon.dashcam.starray.png",
+                     "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
                  }
              ]
 }
