@@ -1,5 +1,5 @@
 {
-    "version":  43,
+    "version":  44,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -124,7 +124,10 @@
                      "version_name":  "1.4.1",
                      "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.dmkcv.sunray/1.4.1/base.apk",
                      "sha256":  "e12de0df15ff9ba636bde1cd7a4fcaf124c97c5b06d9f85854707fbd91c9c8db",
-                     "size":  8002216
+                     "size":  8002216,
+                     "cars":  [
+                                  "IHU624G"
+                              ]
                  },
                  {
                      "package":  "com.esaba.downloader",
@@ -471,7 +474,9 @@
                      "file":  "apps/dev.coldfire.rayon.garage-0.3.1.apk",
                      "sha256":  "82801e0af6ab8a9e66c0ed4e6a4ccf2add5b1f50739644dd4a2a97937eea3563",
                      "size":  181759,
-                     "cars": [ "IHU624G" ],
+                     "cars":  [
+                                  "IHU624G"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.garage.png",
                      "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
                  },
@@ -492,7 +497,9 @@
                      "file":  "apps/dev.coldfire.rayon.sound-0.2.2.apk",
                      "sha256":  "ed8b61a9af649c686bcafbee368f76cb9b4d1525e734ce417762362a81b3998b",
                      "size":  4070242,
-                     "cars": [ "IHU624G" ],
+                     "cars":  [
+                                  "IHU624G"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.sound.png",
                      "icon_sha256":  "d33a706a3df624b1574a98e941ee1752ea6cf52abb50185f69636569b5ad8c10"
                  },
@@ -513,7 +520,9 @@
                      "file":  "apps/dev.coldfire.rayon.dashcam-0.6.3.apk",
                      "sha256":  "fe3eade4a976383942a502b0e84203a822ffe00dc6a8932ad9a9be55811fdba0",
                      "size":  199918,
-                     "cars": [ "IHU624G" ],
+                     "cars":  [
+                                  "IHU624G"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.dashcam.png",
                      "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
                  }
