@@ -1,0 +1,15 @@
+# RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
+# rsig=MEUCIQDu7XmOBJo84Imh2/5uwZiUAap+ArOe2suGo1CsD2A1BAIgBJ+BBu40acrB+OT1O05IKmNktWFjGcnHyDEHx9LsmH8=
+format=1
+kind=update
+app=dev.coldfire.rayon.guard
+version_code=2
+version_name=1.1.0
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.guard-1.1.0.apk
+sha256=88bf7a29d4b54fbd8c4a0a94e92e08de4ea65a493e3aad8890913db5d14d6086
+size=36598
+published=2026-11-29T19:34:38Z
+notes_en=Keeps RayOn running and repairs its install.
+notes_fr=Garde RayOn en marche et répare son installation.
+notes_ar=يبقي RayOn يعمل ويصلح تثبيته.
+sig=MEQCIAXG7wxWrDKoO2rxrqSQNw4Zlw7Yq0IDCg3qnh98T58/AiBO/7RZkbj7DTsdO1UBo4YYWjQ+24X1Ixa04qfj8FFlFQ==
