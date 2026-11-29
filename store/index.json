@@ -1,5 +1,5 @@
 {
-    "version":  44,
+    "version":  45,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -91,7 +91,10 @@
                      "version_name":  "1.1",
                      "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.bilang042.aureseyes/1.1/base.apk",
                      "sha256":  "92c64140c1e24414894425dd8c67439805507937805b1cc6a4437e4931fe0f51",
-                     "size":  13540751
+                     "size":  13540751,
+                     "cars":  [
+                                  "IHU624G"
+                              ]
                  },
                  {
                      "package":  "com.dmkcv.hvacmode",
