@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEQCIGMJeFuextsmqDhKjefiqAWo+djor6hYEdJ0elTdW6fUAiAs1iSkzpLuXkzXzxP1BEEs3GCYIv4cONGzLiLKhceGTg==
+# rsig=MEQCIDxfLBN2R4xPhRhmM+mGfD62woYTyxgixEN4v72SXa5LAiAkptE2f+74yWvMN21XNc1BT3aBSfQbjUuONtmjQsMvrw==
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=97
-version_name=0.42.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.1.apk
-sha256=420c522dd40c825eb9d9ea710d73b362f29afc8d472feb69f9917217b141f9e9
-size=9131117
-published=2026-11-28T19:07:53Z
-notes_en=Fixes.
-notes_fr=Corrections.
-notes_ar=إصلاحات.
-sig=MEQCICvJucoAw07FoE+e7XVoEPtX+sL5rIqIHX4WuCp80rJBAiAkqwMqJYbK98wIc/M2G7OKYNz9CqmZo0pS7qBczzAFKg==
+version_code=100
+version_name=0.42.4
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.4.apk
+sha256=8272d3e16928dedfe4cec918f00cb98e826bb17cc7383497bd510d9e33f8c8d9
+size=9157357
+published=2026-11-29T19:33:44Z
+notes_en=Voice: open or close one window by name (driver, passenger, front, rear). Remote help through the RayOn Remote app. Fixes.
+notes_fr=Voix : ouvrez ou fermez une seule vitre par son nom (conducteur, passager, avant, arrière). Aide à distance via l'appli RayOn Remote. Corrections.
+notes_ar=الصوت: افتح أو أغلق نافذة واحدة باسمها (السائق، الراكب، الأمامية، الخلفية). مساعدة عن بُعد عبر تطبيق RayOn Remote. إصلاحات.
+sig=MEUCIFvWUqeI8DBkeUJYstjIh4SmctJ9VwQftze6M9NjzXUoAiEA/IF/Am1mEiI4awAf8u8HIXIHvIOQ1vUMZnLiyk+77uY=
