@@ -1,0 +1,13 @@
+# RayOn's root helper (Starray). Runs RootD as root from a jar no app can change; it serves only
+# RayOn (uid + signing certificate checked). Restarted by init if it dies.
+# Undo: delete this file and /vendor/etc/rayon/, reboot.
+service rayon_rootd /system/bin/app_process / dev.coldfire.rayon.rootd.RootD
+    class late_start
+    user root
+    group root
+    seclabel u:r:su:s0
+    setenv CLASSPATH /system/priv-app/CarService/CarService.apk:/vendor/etc/rayon/rayon-rootd.jar
+    disabled
+
+on property:sys.boot_completed=1
+    start rayon_rootd

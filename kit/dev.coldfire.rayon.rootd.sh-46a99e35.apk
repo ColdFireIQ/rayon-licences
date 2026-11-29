@@ -1,0 +1,15 @@
+#!/system/bin/sh
+# Installs RayOn's root helper on the Starray (run as root; rayon-install.ps1 pushes the jar and
+# the .rc to /data/local/tmp first). init starts it at every boot from then on.
+set -e
+mount -o rw,remount /vendor 2>/dev/null || true
+mkdir -p /vendor/etc/rayon
+cp /data/local/tmp/rootd-new.jar /vendor/etc/rayon/rayon-rootd.jar
+chmod 644 /vendor/etc/rayon/rayon-rootd.jar
+chcon u:object_r:vendor_file:s0 /vendor/etc/rayon/rayon-rootd.jar
+cp /data/local/tmp/rayon-rootd.rc /vendor/etc/init/rayon-rootd.rc
+chmod 644 /vendor/etc/init/rayon-rootd.rc
+chcon u:object_r:vendor_configs_file:s0 /vendor/etc/init/rayon-rootd.rc 2>/dev/null || chcon u:object_r:vendor_file:s0 /vendor/etc/init/rayon-rootd.rc
+rm -f /data/local/tmp/rootd-new.jar /data/local/tmp/rayon-rootd.rc
+sync
+echo placed
