@@ -1,5 +1,5 @@
 {
-    "version":  45,
+    "version":  46,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -528,6 +528,25 @@
                               ],
                      "icon":  "icons/dev.coldfire.rayon.dashcam.png",
                      "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
+                 },
+                 {
+                     "package":  "dev.coldfire.rayon.dashcam.starray",
+                     "title":  {
+                                   "en":  "RayOn Dashcam",
+                                   "fr":  "RayOn Dashcam",
+                                   "ar":  "RayOn Dashcam"
+                               },
+                     "summary":  {
+                                     "en":  "Four-camera dashcam: loop recording, shock and hard-braking detection, speed, gear, indicators and engine on the video.",
+                                     "fr":  "Dashcam quatre caméras : enregistrement en boucle, détection des chocs et freinages brusques, vitesse, rapport, clignotants et moteur sur la vidéo.",
+                                     "ar":  "كاميرا قيادة بأربع كاميرات: تسجيل متواصل، كشف الصدمات والفرملة القوية، السرعة وناقل الحركة والإشارات والمحرك على الفيديو."
+                                 },
+                     "version_code":  21,
+                     "version_name":  "0.6.3-starray",
+                     "file":  "apps/dev.coldfire.rayon.dashcam.starray-0.6.3-starray.apk",
+                     "sha256":  "73353f1f9e837e97228b1e5fa35025ea17522e33ba0358b40e785566e5866288",
+                     "size":  244007,
+                     "cars": [ "FX11-A2" ]
                  }
              ]
 }
