@@ -1,5 +1,5 @@
 {
-    "version":  49,
+    "version":  50,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -621,7 +621,9 @@
                                        "sha256":  "37f208677b8e5bee1a1584b5ae68424435218777c9fe76b287399e1988f52d30",
                                        "size":  369620
                                    }
-                               ]
+                               ],
+                     "icon":  "icons/com.spotify.music.png",
+                     "icon_sha256":  "d956ab57aa18acab80717764dbb34b54fc8b54c8f389020215b248e74187531c"
                  }
              ]
 }
