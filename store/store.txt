@@ -1,11 +1,11 @@
 # RayOn Store catalog. Signed: editing any line breaks it. Change it with hu-license.ps1 -PublishStoreApp.
-# rsig=MEUCIAkxyiLn9GoIl8yI5uX+VT4cvNoQeBsrKVdPDPn8uk+LAiEAqz/kIhotaFu0z8/r38L67Gz7NM2GzbtBQE8R7B8kcb8=
+# rsig=MEYCIQDaPKmXBEpdLFEpnzwV3rIixhZiPhiOVluYWiZzU4ymlQIhAKZrVbUpKdEZuWDWdP7zf1cwXuvScJnbFi5GcGdmA74V
 format=1
 kind=store
 app=dev.coldfire.rayon.store
-version=48
+version=49
 index=index.json
-index_sha256=96dab977222bea7f936faf40900a60aa51e82d6020f0cfed556daf1792b56e6b
-index_size=31589
-issued=2026-11-29T20:39:30Z
-sig=MEQCIE7m7Qj9mKZTaxtR3Z1UIjQ4xboU0GeY0gjn3vx5Z0CjAiAsUU8+uJvf16xLoCHL+Q2s+KFPCeITMqGDWjzQJj5w+g==
+index_sha256=468643e365ab7f58e8e1ebe0e96a8a3e4748bed808c0ad5606d063278656c0b6
+index_size=34654
+issued=2026-12-01T16:22:02Z
+sig=MEUCIDIUoD4jpNtGEDsgd7yEWedJYRa8HX3jlbMroMu64hTIAiEA+Tf4vPbahSYUTww8F6QkV7+/Gd5/gat8Mdsx+nnvhRQ=
