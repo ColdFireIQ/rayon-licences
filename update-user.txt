@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEYCIQCuXIIGGPKJJkhKO2jI/fYZF3MiIv42+ADptxiueC93nQIhAKE9cu56swnyfhbWDqh4mrydyC/ekQ1iIbzfW0JLLlm6
+# rsig=MEUCIC12xmDziWUThB8pEq0eDVOYqdzn8aGhHy9Wn0iVtM9wAiEAo4QIR+AK4YRJad2kSurgjHMn46cLV1bHELXLlO6JHs4=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=103
-version_name=0.42.7
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.7.apk
-sha256=af83a78dc4c82d0043c81e7f5ce9d0e322cdf087760df2a9f51e973a45b18dcb
-size=15011444
-published=2026-11-29T20:40:27Z
-notes_en=RayOn Garage now works on this car (from RayOn Store). RayOn comes back by itself after the head unit sleeps; RayOn Store installs work.
-notes_fr=RayOn Garage fonctionne maintenant sur cette voiture (depuis RayOn Store). RayOn revient tout seul après la veille ; les installations de RayOn Store fonctionnent.
-notes_ar=يعمل RayOn Garage الآن في هذه السيارة (من RayOn Store). يعود RayOn تلقائياً بعد سكون الشاشة؛ وتعمل عمليات التثبيت من RayOn Store.
-sig=MEUCIQCm5QAnko5uVAZ690OznhBS2hqD4pfZ+cJYFeWpAUPdkgIgK+SuAwV0QGiAwGK2ILLAkERohfRTQ9DkqVreiFxfYeQ=
+version_code=123
+version_name=0.42.27
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.27.apk
+sha256=7dea0eb88794008f2f5daca5f7e03c6c8057536bd630f292c11841402845e6c8
+size=15040116
+published=2026-12-02T07:32:44Z
+notes_en=3D car: real headlights and brake lights, tap a window or the sunroof to open it. Ambient lighting by voice: colours, brightness, breathing, two-colour and linked to driving. Fixes.
+notes_fr=Voiture 3D : vrais phares et feux stop, touchez une vitre ou le toit ouvrant pour l'ouvrir. Éclairage d'ambiance à la voix : couleurs, luminosité, respiration, deux couleurs et lié à la conduite. Corrections.
+notes_ar=السيارة ثلاثية الأبعاد: المصابيح وأضواء الفرامل الحقيقية، المس نافذة أو فتحة السقف لفتحها. الإضاءة المحيطة بالصوت: الألوان والسطوع والتنفس واللونين والمرتبطة بالقيادة. إصلاحات.
+sig=MEYCIQDq+QqoGM+TTyUYPQj7KJlpelrK0eY8A1xhYfhUrf8j7wIhANVHomfQH2/gvHaBzriy5lTlc64zAD/xpKs7YPu+b2z1
