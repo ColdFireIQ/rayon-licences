@@ -1,8 +1,8 @@
 # RayOn phone installer kit. Signed: editing any line breaks it.
-# rsig=MEUCIQDEM2xRL5qi6PTHjo92BsBFr4akFLj0Ol5AiYnTWZ/6JwIgPe+MvSRrSdDmRoJUytXd3OHXi/pTRlO94Ay0laq8l5k=
+# rsig=MEYCIQDNcxSnhoYaZ9zNyXeTBdn56m4kfS2tMxMwppZ0acXRkgIhAK306/q7D5mhhVoopYzHmcOKNGKbj0PnGhk5C5waWKpV
 format=1
 kind=kit
-published=2026-11-29T20:41:10Z
+published=2026-12-02T07:33:41Z
 apk_1=overlay|dev.coldfire.rayon.launcheroverlay|0.13.0|kit/dev.coldfire.rayon.launcheroverlay-0.13.0.apk|114ad2d7c94acf320819d095f98eb94f34a5a11c941c63d988a0349524170644|2105514
 apk_2=pack|dev.coldfire.tr.com.android.dialer|903cfb8d|kit/dev.coldfire.tr.com.android.dialer-903cfb8d.apk|903cfb8d73e58177a7032238c0cf0018ad600439e4c5310e8b4427b6a63c6a73|291162
 apk_3=pack|dev.coldfire.tr.com.ecarx.parking|98907f2c|kit/dev.coldfire.tr.com.ecarx.parking-98907f2c.apk|98907f2c4f464b60bbcd5b21c6d0bdf27b518b2a637010dbc11c877adcd3f33a|78170
@@ -29,7 +29,7 @@ apk_23=pack|dev.coldfire.tr.com.geely.linkhmi|9c9a7a0f|kit/dev.coldfire.tr.com.g
 apk_24=pack|dev.coldfire.tr.ecarx.naviservice|422b2e73|kit/dev.coldfire.tr.ecarx.naviservice-422b2e73.apk|422b2e737ca8337e74c636f771a21a9433a91f75f5d7b984b38bd3f232108b83|24922
 apk_25=pack|dev.coldfire.tr.ecarx.xsf.mediacenter|170e580d|kit/dev.coldfire.tr.ecarx.xsf.mediacenter-170e580d.apk|170e580d0e602035adbf6d157e95cb070255797d0e32e86d3a8f4fefb5b02526|29018
 apk_26=guard|dev.coldfire.rayon.guard|1.1.0|kit/dev.coldfire.rayon.guard-1.1.0.apk|88bf7a29d4b54fbd8c4a0a94e92e08de4ea65a493e3aad8890913db5d14d6086|36598
-apk_27=user|dev.coldfire.rayon|0.42.7|kit/dev.coldfire.rayon-0.42.7.apk|af83a78dc4c82d0043c81e7f5ce9d0e322cdf087760df2a9f51e973a45b18dcb|15011444
+apk_27=user|dev.coldfire.rayon|0.42.27|kit/dev.coldfire.rayon-0.42.27.apk|7dea0eb88794008f2f5daca5f7e03c6c8057536bd630f292c11841402845e6c8|15040116
 apk_28=spack|dev.coldfire.tr.com.android.car.settings|177d634e|kit/dev.coldfire.tr.com.android.car.settings-177d634e.apk|177d634ef305abf418bf4354d490338f56204b6c1a330e8891da53d86bcd5774|8538
 apk_29=spack|dev.coldfire.tr.com.android.dialer|b29b83bc|kit/dev.coldfire.tr.com.android.dialer-b29b83bc.apk|b29b83bcaa27165caee8be3674dbe75739b782241204d3f28f40bbd5558dc10c|160090
 apk_30=spack|dev.coldfire.tr.com.flyme.auto.appstore|6d25133f|kit/dev.coldfire.tr.com.flyme.auto.appstore-6d25133f.apk|6d25133fc15dc7f198dd2df78a6ac4c32a43914a4de0bd43938a06e0bf1817bd|37210
@@ -54,7 +54,7 @@ apk_48=spack|dev.coldfire.tr.com.geely.feedback|09b4f3c9|kit/dev.coldfire.tr.com
 apk_49=spack|dev.coldfire.tr.com.geely.linkhmi|404f16cc|kit/dev.coldfire.tr.com.geely.linkhmi-404f16cc.apk|404f16ccae4783cb04719e136e000cdde36c44568f455dc002492f9642e41658|61786
 apk_50=spack|dev.coldfire.tr.com.geely.map|a8fef147|kit/dev.coldfire.tr.com.geely.map-a8fef147.apk|a8fef147f5c140e1d06149cc39a09a982fe347ebaa9fabc686eebef327006eb5|41306
 apk_51=spack|dev.coldfire.tr.com.roadrover.geely.cardvr|362baa65|kit/dev.coldfire.tr.com.roadrover.geely.cardvr-362baa65.apk|362baa653658ab22df6891aea228f49344653e3226cdcebdb708900b6cd41d5e|29018
-apk_52=rootd|dev.coldfire.rayon.rootd|31d3979d|kit/dev.coldfire.rayon.rootd-31d3979d.apk|31d3979de60fcc290b6a5bdf5fc07d6923942e53b2936985a08db7a3adfa5651|28372
+apk_52=rootd|dev.coldfire.rayon.rootd|a6de434e|kit/dev.coldfire.rayon.rootd-a6de434e.apk|a6de434e65d5db6a62f3eba273223b60842c4bd41be543da058caa4a04e7800e|28882
 apk_53=rootd-rc|dev.coldfire.rayon.rootd.rc|2e05082a|kit/dev.coldfire.rayon.rootd.rc-2e05082a.apk|2e05082a9a40617372ffcf417afcd62a6c65f7778dbe51b3738e335608215377|546
 apk_54=rootd-sh|dev.coldfire.rayon.rootd.sh|46a99e35|kit/dev.coldfire.rayon.rootd.sh-46a99e35.apk|46a99e35927a8b46193b83943c7938f108de51a5a6615ae609c216a549866936|796
-sig=MEQCIH/Uou1JKD9BUOFevk07h7sqPTgpQBXkGWjOB8c8VlmbAiA0HxNenY6HRifdLaL5SR1YDkdnanUBf1YTiAVc+LFc6Q==
+sig=MEUCIG3IdtQNVaVRrtyQau9BI6EDuLE5h9xm0XBancbS4ZZTAiEAhvWys9rXgBCNAeEZWMUVOP8ySWap/nSJbpAUx+Sf6v8=
