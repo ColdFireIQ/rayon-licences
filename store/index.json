@@ -1,5 +1,5 @@
 {
-    "version":  53,
+    "version":  54,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -484,29 +484,6 @@
                      "icon_sha256":  "d33a706a3df624b1574a98e941ee1752ea6cf52abb50185f69636569b5ad8c10"
                  },
                  {
-                     "package":  "dev.coldfire.rayon.garage.starray",
-                     "title":  {
-                                   "en":  "RayOn Garage",
-                                   "fr":  "RayOn Garage",
-                                   "ar":  "RayOn Garage"
-                               },
-                     "summary":  {
-                                     "en":  "Your car\u0027s maintenance book: oil, filters, brakes, tyres and more, with what is due next by distance and time.",
-                                     "fr":  "Le carnet d\u0027entretien de la voiture : vidange, filtres, freins, pneus et plus, avec ce qui arrive ensuite selon les kilomètres et le temps.",
-                                     "ar":  "دفتر صيانة سيارتك: الزيت والفلاتر والفرامل والعجلات وغيرها، مع ما يحين موعده حسب المسافة والوقت."
-                                 },
-                     "version_code":  5,
-                     "version_name":  "0.3.1-starray",
-                     "file":  "apps/dev.coldfire.rayon.garage.starray-0.3.1-starray.apk",
-                     "sha256":  "e25b7fedfae43179009f6ad5fd8c437d28e516d62318ec33db1b8a6df0ed95a3",
-                     "size":  195391,
-                     "cars":  [
-                                  "FX11-A2"
-                              ],
-                     "icon":  "icons/dev.coldfire.rayon.garage.starray.png",
-                     "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
-                 },
-                 {
                      "package":  "com.spotify.music",
                      "title":  {
                                    "en":  "Spotify"
@@ -619,8 +596,31 @@
                      "file":  "apps/dev.coldfire.rayon.garage-0.4.0.apk",
                      "sha256":  "106a01bc75b891efc24d7126d63ab6713214d88acd806a3f76614dd54716830b",
                      "size":  186207,
-                     "cars": [ "IHU624G" ],
+                     "cars":  [
+                                  "IHU624G"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.garage.png",
+                     "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
+                 },
+                 {
+                     "package":  "dev.coldfire.rayon.garage.starray",
+                     "title":  {
+                                   "en":  "RayOn Garage",
+                                   "fr":  "RayOn Garage",
+                                   "ar":  "RayOn Garage"
+                               },
+                     "summary":  {
+                                     "en":  "Your car\u0027s maintenance book: oil, filters, brakes, tyres and more, with what is due next by distance and time.",
+                                     "fr":  "Le carnet d\u0027entretien de la voiture : vidange, filtres, freins, pneus et plus, avec ce qui arrive ensuite selon les kilomètres et le temps.",
+                                     "ar":  "دفتر صيانة سيارتك: الزيت والفلاتر والفرامل والعجلات وغيرها، مع ما يحين موعده حسب المسافة والوقت."
+                                 },
+                     "version_code":  6,
+                     "version_name":  "0.4.0-starray",
+                     "file":  "apps/dev.coldfire.rayon.garage.starray-0.4.0-starray.apk",
+                     "sha256":  "fe676ec901c4986feb971d63dca9ba5ea2745ab05e5f8c71f39b2088642be277",
+                     "size":  195391,
+                     "cars": [ "FX11-A2" ],
+                     "icon":  "icons/dev.coldfire.rayon.garage.starray.png",
                      "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
                  }
              ]
