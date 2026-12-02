@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEQCIDxfLBN2R4xPhRhmM+mGfD62woYTyxgixEN4v72SXa5LAiAkptE2f+74yWvMN21XNc1BT3aBSfQbjUuONtmjQsMvrw==
+# rsig=MEUCIAFOTwSdb0plGI6uSF5W2nE5fQxoZGNidwc4BLTMJrH+AiEA5eOJe3P+esxHm/cf3USU8UWqQGNC5o+MXRos3zlEcv4=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=100
-version_name=0.42.4
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.4.apk
-sha256=8272d3e16928dedfe4cec918f00cb98e826bb17cc7383497bd510d9e33f8c8d9
-size=9157357
-published=2026-11-29T19:33:44Z
-notes_en=Voice: open or close one window by name (driver, passenger, front, rear). Remote help through the RayOn Remote app. Fixes.
-notes_fr=Voix : ouvrez ou fermez une seule vitre par son nom (conducteur, passager, avant, arrière). Aide à distance via l'appli RayOn Remote. Corrections.
-notes_ar=الصوت: افتح أو أغلق نافذة واحدة باسمها (السائق، الراكب، الأمامية، الخلفية). مساعدة عن بُعد عبر تطبيق RayOn Remote. إصلاحات.
-sig=MEUCIFvWUqeI8DBkeUJYstjIh4SmctJ9VwQftze6M9NjzXUoAiEA/IF/Am1mEiI4awAf8u8HIXIHvIOQ1vUMZnLiyk+77uY=
+version_code=123
+version_name=0.42.27
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.27.apk
+sha256=258a6cade095817077441e153640ac921a5a3638adf9d1fb299ba57d886708f0
+size=9185657
+published=2026-12-02T07:32:32Z
+notes_en=3D car: real headlights and brake lights, tap a window or the sunroof to open it. Ambient lighting by voice: colours, brightness, breathing, two-colour and linked to driving. Fixes.
+notes_fr=Voiture 3D : vrais phares et feux stop, touchez une vitre ou le toit ouvrant pour l'ouvrir. Éclairage d'ambiance à la voix : couleurs, luminosité, respiration, deux couleurs et lié à la conduite. Corrections.
+notes_ar=السيارة ثلاثية الأبعاد: المصابيح وأضواء الفرامل الحقيقية، المس نافذة أو فتحة السقف لفتحها. الإضاءة المحيطة بالصوت: الألوان والسطوع والتنفس واللونين والمرتبطة بالقيادة. إصلاحات.
+sig=MEQCIDAmnKu7Sq6Y0FBEkyU0JROffFXhBKCYtvSJqKX9YU+MAiAEmVSKH5/FZwPGyIGKGt28loXoK5mWTS3YV9Eld8tA9A==
