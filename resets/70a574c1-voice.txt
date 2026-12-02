@@ -1,0 +1,10 @@
+# RayOn voice PIN reset for one car. Signed: editing any line breaks it. Applies once, until it expires.
+format=1
+kind=owner-reset
+action=voice-pin
+car=70a574c1
+reset_id=6e4534c9919cf307
+issued=2026-12-02T11:14:44Z
+expires=2027-01-01T11:14:44Z
+car_key_sha256=ad695036ca2f08b0cc25d1e943a588fcae94312f370e0ea20ff4459d247f584e
+sig=MEUCICSYoaXA9v0jtRJkh2yQwAqE85aglB87F13JVdr74NwLAiEA3BpoLU15vQUiVBOu4nOKAHt6hF4OGYRXnrRsUGbksLg=
