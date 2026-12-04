@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIQCqwpjXlESQe1t+Y8v255BIW3sed28Um4kKoHLxwbAmWAIgb9xya8UPgIREwhZpSsW2mUf6cVLd7W3+HDPdnOKpKjg=
+# rsig=MEYCIQDHPm1Hb985/HJRsshhRqdt/VCV5UOTw1xtMbNw5hZhwgIhAIiCIzs8eIB1IlElJfZagFz1QwozkSg5+EsNdMj3ZWs+
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=126
-version_name=0.43.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.1.apk
-sha256=4112ae1e88c8fbd1650c9ca45a39efaaec582931caeb41eb811c1786d7bb227c
+version_code=127
+version_name=0.43.2
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.2.apk
+sha256=d7ad30b3bb69800ee5abdddd86146712bb647da4a55c215354059f3f6c668011
 size=9395005
-published=2026-12-04T11:41:11Z
+published=2026-12-04T11:43:51Z
 notes_en=✨ What's new in RayOn\n\n🖼️ 80+ new wallpapers: cartoons for kids, beaches, mountains, space…\n📱 Your own photo as wallpaper: scan, pick, done!\n🎙️ Pick your assistant's voice: female or male\n🚗 3D car: no longer hides the Wi-Fi menu or your widgets, and the brake lights now light up for real\n\n👉 Find it in RayOn › Screen › Wallpaper, and RayOn › Voice
 notes_fr=✨ Les nouveautés de RayOn\n\n🖼️ Plus de 80 nouveaux fonds d'écran : dessins animés pour enfants, plages, montagnes, espace…\n📱 Votre propre photo en fond d'écran : scannez, choisissez, c'est fait !\n🎙️ Choisissez la voix de l'assistant : féminine ou masculine\n🚗 Voiture 3D : ne cache plus le menu Wi-Fi ni vos widgets, et les feux stop s'allument pour de vrai\n\n👉 Dans RayOn › Écran › Fond d'écran, et RayOn › Voix
 notes_ar=✨ الجديد في RayOn\n\n🖼️ أكثر من 80 خلفية جديدة: رسوم متحركة للأطفال، شواطئ، جبال، فضاء…\n📱 صورتك الخاصة كخلفية: امسح الرمز، اختر الصورة، وانتهى!\n🎙️ اختر صوت المساعد: نسائي أو رجالي\n🚗 السيارة ثلاثية الأبعاد: لم تعد تغطي قائمة Wi-Fi ولا أدواتك، وأضواء الفرامل تضيء فعلًا\n\n👉 في RayOn › الشاشة › الخلفية، و RayOn › الأوامر الصوتية
-sig=MEYCIQCN2lNSEdjXLB7cyv7+XcAAy5rvmVLnYyHWtxDN/RIuPwIhAL9u65rn2qQIh4KsQyApBnmSXvLeryAx/dkhCOSkJSwt
+sig=MEUCIHgTt6tbPXytH8JjGNNAJO4UASvrSZN+A0yx5BUS+1hCAiEAwcn0SoeojomNY2wucPc4xa2mI4E2jT8hf2zIXo1sedA=
