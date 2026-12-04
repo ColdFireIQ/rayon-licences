@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIAFOTwSdb0plGI6uSF5W2nE5fQxoZGNidwc4BLTMJrH+AiEA5eOJe3P+esxHm/cf3USU8UWqQGNC5o+MXRos3zlEcv4=
+# rsig=MEUCIQDXLj17et2T2f4nZ0L9zkINTMID+UXk9UGc5qAn0Xy/zAIgQQyCLXNy+YDzi0UHWl5jw8iHAJ2W+kwdhbtLZYZLvQs=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=123
-version_name=0.42.27
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.42.27.apk
-sha256=258a6cade095817077441e153640ac921a5a3638adf9d1fb299ba57d886708f0
-size=9185657
-published=2026-12-02T07:32:32Z
-notes_en=3D car: real headlights and brake lights, tap a window or the sunroof to open it. Ambient lighting by voice: colours, brightness, breathing, two-colour and linked to driving. Fixes.
-notes_fr=Voiture 3D : vrais phares et feux stop, touchez une vitre ou le toit ouvrant pour l'ouvrir. Éclairage d'ambiance à la voix : couleurs, luminosité, respiration, deux couleurs et lié à la conduite. Corrections.
-notes_ar=السيارة ثلاثية الأبعاد: المصابيح وأضواء الفرامل الحقيقية، المس نافذة أو فتحة السقف لفتحها. الإضاءة المحيطة بالصوت: الألوان والسطوع والتنفس واللونين والمرتبطة بالقيادة. إصلاحات.
-sig=MEQCIDAmnKu7Sq6Y0FBEkyU0JROffFXhBKCYtvSJqKX9YU+MAiAEmVSKH5/FZwPGyIGKGt28loXoK5mWTS3YV9Eld8tA9A==
+version_code=126
+version_name=0.43.1
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.1.apk
+sha256=4112ae1e88c8fbd1650c9ca45a39efaaec582931caeb41eb811c1786d7bb227c
+size=9395005
+published=2026-12-04T11:39:42Z
+notes_en=New: 80+ wallpapers (kids, beaches, landscapes, mountains, space...) and your own photo from your phone. Choose a male or female voice for the assistant. Fixes: the 3D car no longer covers the Wi-Fi menu or the widget editor; brake lights on the 3D car.
+notes_fr=Nouveau : plus de 80 fonds d'écran (enfants, plages, paysages, montagnes, espace...) et votre propre photo depuis votre téléphone. Choisissez une voix masculine ou féminine pour l'assistant. Corrections : la voiture 3D ne cache plus le menu Wi-Fi ni l'éditeur de widgets ; feux stop de la voiture 3D.
+notes_ar=جديد: أكثر من 80 خلفية (أطفال، شواطئ، مناظر طبيعية، جبال، فضاء...) وصورتك الخاصة من هاتفك. اختر صوتًا رجاليًا أو نسائيًا للمساعد. إصلاحات: السيارة ثلاثية الأبعاد لم تعد تغطي قائمة Wi-Fi ولا محرر الأدوات؛ أضواء الفرامل في السيارة ثلاثية الأبعاد.
+sig=MEUCIQCtg8kuoIya/R2MPRoAcdJuylPrhwKfzZidSj1v+qKy+QIgLSIGC0unqDEEC7m5U4CMekcRmhp3qcrnCslQFHgJW5M=
