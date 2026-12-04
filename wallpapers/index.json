@@ -1,0 +1,2608 @@
+{
+ "format": 2,
+ "version": 3,
+ "updated": "2026-12-04T10:01:30Z",
+ "categories": [
+  {
+   "id": "kids",
+   "title": {
+    "en": "Kids",
+    "fr": "Enfants",
+    "ar": "أطفال"
+   }
+  },
+  {
+   "id": "beaches",
+   "title": {
+    "en": "Beaches",
+    "fr": "Plages",
+    "ar": "شواطئ"
+   }
+  },
+  {
+   "id": "landscapes",
+   "title": {
+    "en": "Landscapes",
+    "fr": "Paysages",
+    "ar": "مناظر طبيعية"
+   }
+  },
+  {
+   "id": "mountains",
+   "title": {
+    "en": "Mountains",
+    "fr": "Montagnes",
+    "ar": "جبال"
+   }
+  },
+  {
+   "id": "night",
+   "title": {
+    "en": "Night city",
+    "fr": "Ville de nuit",
+    "ar": "مدينة ليلا"
+   }
+  },
+  {
+   "id": "space",
+   "title": {
+    "en": "Space",
+    "fr": "Espace",
+    "ar": "الفضاء"
+   }
+  },
+  {
+   "id": "abstract",
+   "title": {
+    "en": "Dark & abstract",
+    "fr": "Sombre & abstrait",
+    "ar": "داكن وتجريدي"
+   }
+  }
+ ],
+ "wallpapers": [
+  {
+   "id": "kids_sunny_road",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Sunny road",
+    "fr": "Route ensoleillée",
+    "ar": "طريق مشمس"
+   },
+   "thumb": "thumbs/kids_sunny_road.jpg",
+   "thumb_sha256": "9b67b42506271dc19912e337fe25dcea15c2e95f6e800294c7e0e440bfb4428e",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_sunny_road.jpg",
+     "size": 65600,
+     "sha256": "ebacfc41dfbc63ec6b80c7f09f6c7164492c0c8f3ef346a9e1e8eec8cb1040f7"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_sunny_road.jpg",
+     "size": 96527,
+     "sha256": "73233ee38f29cfcb3dac42732e2c10af540df5a7d3489ef406ce4e1853b3294d"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_rocket",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Rocket to the moon",
+    "fr": "Fusée vers la lune",
+    "ar": "صاروخ نحو القمر"
+   },
+   "thumb": "thumbs/kids_rocket.jpg",
+   "thumb_sha256": "340631ee90ca1511c6fe45afc087ecba45428a20e7d336c60197e9ad449da394",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_rocket.jpg",
+     "size": 74995,
+     "sha256": "beca739f5296cd58563caccd00ac60a2f8f6e096676ef60f15e16135c1539e43"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_rocket.jpg",
+     "size": 112938,
+     "sha256": "f5ada8ce1a0c946ef8fb6b491222afa581316a069736faaa71f602bf8422e84f"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_underwater",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Under the sea",
+    "fr": "Sous la mer",
+    "ar": "تحت البحر"
+   },
+   "thumb": "thumbs/kids_underwater.jpg",
+   "thumb_sha256": "1e8c0e5f0600750ffe1f332a69ad11da6666940302456739ff8b710ebde89251",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_underwater.jpg",
+     "size": 78751,
+     "sha256": "ef5745dfc6767bc4502ab40e8760c72b170b54eb6b1c5cb4653dc4df56d79e32"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_underwater.jpg",
+     "size": 124400,
+     "sha256": "43045c1109326c62945532483add7e79507eae6770c34628292c459345f79b2d"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_balloons",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Hot-air balloons",
+    "fr": "Montgolfières",
+    "ar": "مناطيد"
+   },
+   "thumb": "thumbs/kids_balloons.jpg",
+   "thumb_sha256": "19a0c9a477fd9d1b6b0f940fc3b8c99bfe573cccb846260ad6a5eef1fc3cca55",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_balloons.jpg",
+     "size": 54018,
+     "sha256": "487b36491320123fd7cee83a819b6ff207185e94d210b4c131700b59396755ff"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_balloons.jpg",
+     "size": 86128,
+     "sha256": "880ee33ba889c69ceb1091268613aecfdf59b784621af95b727a0f354b5b80ad"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_rainbow",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Rainbow",
+    "fr": "Arc-en-ciel",
+    "ar": "قوس قزح"
+   },
+   "thumb": "thumbs/kids_rainbow.jpg",
+   "thumb_sha256": "8a35ca1827339e48944156f91c35bc32b003a987557ab8d5e49891ad6f3785b2",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_rainbow.jpg",
+     "size": 92634,
+     "sha256": "e6c064e4c9907468c57ab1c46e9e0e8c843e496c3c774c1c98c9d8894c691467"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_rainbow.jpg",
+     "size": 143201,
+     "sha256": "08f0db3c98353cb1937d490f324ae88e9b4a85d82f4ccc6011301ce6c2b914e3"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_dinos",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Friendly dinosaurs",
+    "fr": "Gentils dinosaures",
+    "ar": "ديناصورات لطيفة"
+   },
+   "thumb": "thumbs/kids_dinos.jpg",
+   "thumb_sha256": "e787e38a853469d169170059f839e6675330221e6f73452e4beef4840892779d",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_dinos.jpg",
+     "size": 50928,
+     "sha256": "131ac8342870d5ebe2c98277f7f815875d3752c8d7399b0d876cf3cd1701ab6e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_dinos.jpg",
+     "size": 85184,
+     "sha256": "36a44af144b9026649d8397b6f60bf4e76f24388dce795f9ad2628ca1d68ba7c"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_train",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Little train",
+    "fr": "Petit train",
+    "ar": "قطار صغير"
+   },
+   "thumb": "thumbs/kids_train.jpg",
+   "thumb_sha256": "43b76b6aa57430e45f54936786fe15f544367dfcbbf85919ea333abae75851a8",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_train.jpg",
+     "size": 68379,
+     "sha256": "a26be2ce4ad09b1917cc0831e16fddb39404f277a84709e6c7b99ce85e1b1382"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_train.jpg",
+     "size": 103413,
+     "sha256": "416e764b4d8c509042e676c4439e447a2999fa93d80916536568eb945b1643d8"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_night_town",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Good night",
+    "fr": "Bonne nuit",
+    "ar": "تصبح على خير"
+   },
+   "thumb": "thumbs/kids_night_town.jpg",
+   "thumb_sha256": "6dafaf05593166ba33579f8335b96e86edf705502767a740e15b974084f4ffaf",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_night_town.jpg",
+     "size": 93665,
+     "sha256": "0eeaa9f7f4bd52f4ca37dd982920d583e197b329fabe99f894139101e21f23f9"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_night_town.jpg",
+     "size": 143493,
+     "sha256": "eeed9de99b999f7dec237da9a54fc78d24a895a55aaff977d85701563602767c"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_farm",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "On the farm",
+    "fr": "À la ferme",
+    "ar": "في المزرعة"
+   },
+   "thumb": "thumbs/kids_farm.jpg",
+   "thumb_sha256": "9dd026a981b8779e1aaedca0e4938468284936c9bfe61be717031abc74ab6364",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_farm.jpg",
+     "size": 80541,
+     "sha256": "ec269be0bc1488f3955b3a2aee2aa8a07f6cbdcc8412996ed84a3e7e17b06a74"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_farm.jpg",
+     "size": 114576,
+     "sha256": "f856a48130d0b788bee6840da993f088999c2b93917c14bf41098fcfe576d337"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_safari",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Safari",
+    "fr": "Safari",
+    "ar": "سفاري"
+   },
+   "thumb": "thumbs/kids_safari.jpg",
+   "thumb_sha256": "3d16d2d6b679a3f91fe01cb1892c5a29a041dc47b73e6d94bc7a8b220035b4b1",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_safari.jpg",
+     "size": 50893,
+     "sha256": "ebc7e0260f6ae36bb3ebaa951048a9d59942261598fd00ec11046d4449a3d881"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_safari.jpg",
+     "size": 78458,
+     "sha256": "aead1de47f8f70483fcc6dd91341850875b5e126d9969f38e706bbc29b8acdf3"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_ufo",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Friendly alien",
+    "fr": "Gentil extraterrestre",
+    "ar": "كائن فضائي لطيف"
+   },
+   "thumb": "thumbs/kids_ufo.jpg",
+   "thumb_sha256": "0525eec3a3e6fcd055e61216530fdbb63e79750b41012bbc98ce3272c742e217",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_ufo.jpg",
+     "size": 68230,
+     "sha256": "bf0f70d28a72cf3f6dffb706246c5efadddbae19a0416954017eeba7fede7e6c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_ufo.jpg",
+     "size": 103401,
+     "sha256": "ef59dbad07285ac11fd4f7e5474cdd2c3641c4a61049e2989d31c727829122e7"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_snowman",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Snowman",
+    "fr": "Bonhomme de neige",
+    "ar": "رجل الثلج"
+   },
+   "thumb": "thumbs/kids_snowman.jpg",
+   "thumb_sha256": "aed671bcd59abe316578882d19c29e0b27e1b5ccc3c89b4c4378ec22b5f054b4",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_snowman.jpg",
+     "size": 56825,
+     "sha256": "8f596ad891deb4aa7d24d402c3c562334caf1f8583ee9519eb1466581eeaa800"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_snowman.jpg",
+     "size": 85372,
+     "sha256": "eccae352f852978f994d8a26581aadd3076b8207bde18111c1a40cc6425a9e39"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_castle",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Castle",
+    "fr": "Château",
+    "ar": "قلعة"
+   },
+   "thumb": "thumbs/kids_castle.jpg",
+   "thumb_sha256": "bfb8c5894379b713de32b1dd3b98d242e91926ce0fcd0496934a0e6226ceab8c",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_castle.jpg",
+     "size": 50369,
+     "sha256": "0b5761b9ba4deed4098ea20921464f15cc0ee107c8c999b95dca782b8b33cfe3"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_castle.jpg",
+     "size": 75040,
+     "sha256": "d389f5c309af0d6b1c5851c51e22f332b95f3e5a5731164426f69eacb370d95a"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_meadow",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Butterflies",
+    "fr": "Papillons",
+    "ar": "فراشات"
+   },
+   "thumb": "thumbs/kids_meadow.jpg",
+   "thumb_sha256": "257b2479c5a49503b54ce34ec5b9ea4827024b82e72779bb41360905f5a394e9",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_meadow.jpg",
+     "size": 61861,
+     "sha256": "a5b14032b3a719f1131ba8b305f722af7d20411402411591a4cb321e483204e3"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_meadow.jpg",
+     "size": 96164,
+     "sha256": "0c76ddb00e18f4df8fd0815b62953b337f4a6432e16114dd69b77de12127bae8"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_penguins",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Penguins",
+    "fr": "Manchots",
+    "ar": "بطاريق"
+   },
+   "thumb": "thumbs/kids_penguins.jpg",
+   "thumb_sha256": "487ddefc929aadb842ef8c406a3a38c01d0542776903aad7734fd573fd65ccea",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_penguins.jpg",
+     "size": 67893,
+     "sha256": "98e06056c0a45c81d6216f4d75985977ebd3c9c4fdfed0f41c5d25fa778c8916"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_penguins.jpg",
+     "size": 104192,
+     "sha256": "6dbd94496966cf313081577e929e0b9b5f6a6a3a29c8b907c8e152ce71a429e6"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_pirate_ship",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Pirate ship",
+    "fr": "Bateau pirate",
+    "ar": "سفينة قراصنة"
+   },
+   "thumb": "thumbs/kids_pirate_ship.jpg",
+   "thumb_sha256": "c1cf2eaffb925bbf396ecd54068cf027ab369fe75b2c1728d28d4c194594f6d7",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_pirate_ship.jpg",
+     "size": 86872,
+     "sha256": "5f672e7fc7ed882249705cc9b775ca2b2ab4ea3776806a34793fe543aa19c15a"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_pirate_ship.jpg",
+     "size": 138290,
+     "sha256": "a18337cef9b6e635ee82f5029c223037780c78d10a371b21faff294506d1a5e5"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_forest_friends",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Forest friends",
+    "fr": "Amis de la forêt",
+    "ar": "أصدقاء الغابة"
+   },
+   "thumb": "thumbs/kids_forest_friends.jpg",
+   "thumb_sha256": "36d2aee462bd40f6f997b93d819cc07df6be801a4e422fef8e978dc1826e352f",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_forest_friends.jpg",
+     "size": 73495,
+     "sha256": "7a4b8a00243c20bad6ee7431d0d67480dd8c950e9a7c93d45082b456203a682f"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_forest_friends.jpg",
+     "size": 107492,
+     "sha256": "294f2a31081d5cc49a7d36a4431df516285958ce4b223a472abfa9048c14ca99"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_kites",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Kites at the beach",
+    "fr": "Cerfs-volants à la plage",
+    "ar": "طائرات ورقية على الشاطئ"
+   },
+   "thumb": "thumbs/kids_kites.jpg",
+   "thumb_sha256": "37ea3306f43b57aa718e1f96ca592fea62531db21674410aef8bbb8b161c0ad6",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_kites.jpg",
+     "size": 62696,
+     "sha256": "373575151700d80d0c3ef598bb793934f1212838dc6daa6eefa2d720836c4270"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_kites.jpg",
+     "size": 94753,
+     "sha256": "1178b997caffd1f6e8fd1823a7aeb278b5eb372640832569aebd8244b8afa5a8"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "beach_crete_bay",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Cretan bay",
+    "fr": "Baie de Crète",
+    "ar": "خليج في كريت"
+   },
+   "thumb": "thumbs/beach_crete_bay.jpg",
+   "thumb_sha256": "d187b52354a15ecbb3f606a70abe7b0eb8ff5c75562b640d68d17f6fac311ffa",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_crete_bay.jpg",
+     "size": 510050,
+     "sha256": "9d059c44ceea4dc75eb1a584a09ee1234951f107e0cf6a616f0f957617b7bd78"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_crete_bay.jpg",
+     "size": 973766,
+     "sha256": "a8a36b27195190fc96105516e33e68d8388c198e6c3c4e1d54dbe7580bc02e4f"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Jebulon",
+   "source": "https://commons.wikimedia.org/wiki/File:Komos_site_baie_Cr%C3%A8te.jpg"
+  },
+  {
+   "id": "beach_ishigaki",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "White sand beach",
+    "fr": "Plage de sable blanc",
+    "ar": "شاطئ الرمل الأبيض"
+   },
+   "thumb": "thumbs/beach_ishigaki.jpg",
+   "thumb_sha256": "2da9cce20a6ceb44da4c315ceacd5c1b3cc787104daf0bf2c369668caf850efa",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_ishigaki.jpg",
+     "size": 523181,
+     "sha256": "cd6808d4b2ed3d27a411c62512097d6b76119d67f42a970e5a26fa254648503c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_ishigaki.jpg",
+     "size": 1000380,
+     "sha256": "f05b06bb723f938fdadeaf70cdf1af4687be1d45beb30f2e3c3c838dd859b25f"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Syced",
+   "source": "https://commons.wikimedia.org/wiki/File:Tommy_Beach,_on_Ishigakijima_7.jpg"
+  },
+  {
+   "id": "beach_ishigaki_hills",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Beach and green hills",
+    "fr": "Plage et collines vertes",
+    "ar": "شاطئ وتلال خضراء"
+   },
+   "thumb": "thumbs/beach_ishigaki_hills.jpg",
+   "thumb_sha256": "f0191a4cf70d8c283c81740ca15d8b22cde03e72b3be2c0060de0c6b7165f872",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_ishigaki_hills.jpg",
+     "size": 673228,
+     "sha256": "d6d78fa8312032aa99089661e66537187510c4f31331eb0942889381bfa91e20"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_ishigaki_hills.jpg",
+     "size": 1281958,
+     "sha256": "ac58ff657485f628afa28a095cb7d567df05ff53e097f3d75033fed844e29e46"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Syced",
+   "source": "https://commons.wikimedia.org/wiki/File:Tommy_Beach,_on_Ishigakijima_21.jpg"
+  },
+  {
+   "id": "beach_tropical_waves",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Tropical waves",
+    "fr": "Vagues tropicales",
+    "ar": "أمواج استوائية"
+   },
+   "thumb": "thumbs/beach_tropical_waves.jpg",
+   "thumb_sha256": "08c9d3c47b5adb67eae1e06995ad1372763be97b971b086e6b96e8afd6d4794b",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_tropical_waves.jpg",
+     "size": 413874,
+     "sha256": "ac1070b81d75c7939771535c2e5656ba1f3296d05d8200b04adff9a39cd054fa"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_tropical_waves.jpg",
+     "size": 724113,
+     "sha256": "fd9bc4ca78bcc24d943059c4d0c4b05166a9f141d55af1a9e62b1e5aee87d2cb"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Brodie Vissers",
+   "source": "https://commons.wikimedia.org/wiki/File:Tropical-beach.jpg"
+  },
+  {
+   "id": "beach_driftwood_pier",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Driftwood and pier",
+    "fr": "Bois flotté et jetée",
+    "ar": "خشب طافٍ ورصيف"
+   },
+   "thumb": "thumbs/beach_driftwood_pier.jpg",
+   "thumb_sha256": "91f15dd0dfe0c772f8f5d85a8bc135669e5a8967e9e07e36343fa2e1a31fcf07",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_driftwood_pier.jpg",
+     "size": 327191,
+     "sha256": "abdcf3e6bd79a195b5014026fbe54ed867486f69f72a8f6d48ee054f37c049ae"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_driftwood_pier.jpg",
+     "size": 607626,
+     "sha256": "6d74d3571ac81cd617798643a0347a0ed7a2f19e631794b523d0e710ed796456"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_Art.New_Brighton_Beach._NZ_(39511433445).jpg"
+  },
+  {
+   "id": "beach_tropical_green",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Tropical cove",
+    "fr": "Crique tropicale",
+    "ar": "خليج استوائي"
+   },
+   "thumb": "thumbs/beach_tropical_green.jpg",
+   "thumb_sha256": "bf1490ce4655af4de3a3884e124e29be6e19c9f03378cb4404e2864753c7a6fc",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_tropical_green.jpg",
+     "size": 786738,
+     "sha256": "a8835c0f1a102e80b5a26ef3caa37e93ca73b02aa9dfd29201e19e5dd645cbad"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_tropical_green.jpg",
+     "size": 1535292,
+     "sha256": "b77cc144046d9a2318e2cad1fa3435acd50ca090f23afe77c70bc78e44fd1471"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "[Alex Agrico]",
+   "source": "https://commons.wikimedia.org/wiki/File:Serene_Tropical_Beach_with_Lush_Greenery.jpg"
+  },
+  {
+   "id": "beach_cliffs_drone",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Cliffs from above",
+    "fr": "Falaises vues du ciel",
+    "ar": "منحدرات من الأعلى"
+   },
+   "thumb": "thumbs/beach_cliffs_drone.jpg",
+   "thumb_sha256": "a470fdddaf0baeee108d09a7d2c2769c6f0df61d9b547f1f499e9c4dd45e2050",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_cliffs_drone.jpg",
+     "size": 523648,
+     "sha256": "344b175f1bfac99d44ca20be009803ef55cd79ad7b724da6c4781e1b19ee8201"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_cliffs_drone.jpg",
+     "size": 1131935,
+     "sha256": "f626c39cd2985cd71c320d10014a6ccd1ff2875e1b763a455384b4f5f19d278d"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Sidharth Bhatia sidharthbhatia",
+   "source": "https://commons.wikimedia.org/wiki/File:Drone_view_of_cliffs_on_coast_(Unsplash).jpg"
+  },
+  {
+   "id": "beach_coastal_bay",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Coastal bay",
+    "fr": "Baie côtière",
+    "ar": "خليج ساحلي"
+   },
+   "thumb": "thumbs/beach_coastal_bay.jpg",
+   "thumb_sha256": "6383f44787f1f07ecbccd06a868561f7cdf7c20cc783e2851417a81df860741e",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/beach_coastal_bay.jpg",
+     "size": 578808,
+     "sha256": "e8e335f5da2877be8f58eca621e4a7c1b0417f990fcaedb184e1811cd789eb1c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/beach_coastal_bay.jpg",
+     "size": 1163043,
+     "sha256": "9885db60c4a9b2f5d2fab79b256c8050f47bdf07694e5f450d63dfc7660e1193"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Thomas Kelley thkelley",
+   "source": "https://commons.wikimedia.org/wiki/File:Coastal_bay_cliffs_(Unsplash).jpg"
+  },
+  {
+   "id": "sea_sunset_rocks",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Sunset on the rocks",
+    "fr": "Coucher de soleil sur les rochers",
+    "ar": "غروب فوق الصخور"
+   },
+   "thumb": "thumbs/sea_sunset_rocks.jpg",
+   "thumb_sha256": "ebbc87de1379b3b28a6f14959f0ec58c246d7db9a50b1754a64e0d4cc4faf97a",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sea_sunset_rocks.jpg",
+     "size": 263722,
+     "sha256": "f14aaec04bf86c3a1dc6535226b3b33d25dfca8098b5da39015ee1baf7207016"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sea_sunset_rocks.jpg",
+     "size": 488552,
+     "sha256": "61328c5c4754ebcc0d3561b913aacc48aaac83fc09e0bf9ea448dec5569270f6"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Janko Ferlič thepootphotographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_a_sea_in_Fl%C3%B8_(Unsplash).jpg"
+  },
+  {
+   "id": "sea_sunset_bridge",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Sunset by the sea bridge",
+    "fr": "Coucher de soleil au ponton",
+    "ar": "غروب عند جسر البحر"
+   },
+   "thumb": "thumbs/sea_sunset_bridge.jpg",
+   "thumb_sha256": "d3e86c862e963d389d051b83580b24b43712eac8b0bd3feba9cfe88283b49916",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sea_sunset_bridge.jpg",
+     "size": 402518,
+     "sha256": "74e0377742d3660be2ee439846cad16389e7b73c4e455f8e6bcfdfc76dd70a1e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sea_sunset_bridge.jpg",
+     "size": 728908,
+     "sha256": "0f2ed744702481917e52282c19cff4aa376522df7d001f4721d299c1b11a907a"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Shagil Kannur",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Thalassery_sea_bridge_.jpeg"
+  },
+  {
+   "id": "sea_sunset_mirror",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Mirror sea at sunset",
+    "fr": "Mer miroir au couchant",
+    "ar": "بحر كالمرآة عند الغروب"
+   },
+   "thumb": "thumbs/sea_sunset_mirror.jpg",
+   "thumb_sha256": "036c4bfaafd9c6fbcbffa0518bfc06681e553d2109885e59b7bd4702ad785560",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sea_sunset_mirror.jpg",
+     "size": 233588,
+     "sha256": "2b668462be7441591ee965f40fee8f360d495e59e509ec73bdfc7bc9adaf2e5e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sea_sunset_mirror.jpg",
+     "size": 515769,
+     "sha256": "6bf4d585e55954db59d8583d391b76ded0ab5cb6977e430bbf19e977456f8a60"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Unknown author",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_sky_water.jpg"
+  },
+  {
+   "id": "sea_sunset_gulf",
+   "version": 1,
+   "category": "beaches",
+   "title": {
+    "en": "Gulf sunset",
+    "fr": "Coucher de soleil sur le Golfe",
+    "ar": "غروب الخليج"
+   },
+   "thumb": "thumbs/sea_sunset_gulf.jpg",
+   "thumb_sha256": "87825fd5fbd5b022a6b002f8b34b94ef72276dd6fe60f60a7b0c31d139f5e459",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sea_sunset_gulf.jpg",
+     "size": 433275,
+     "sha256": "2de8de51e4fb41aa4f6cffde120efdebf866e46cfc7184ebd2f06d3cc0529b94"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sea_sunset_gulf.jpg",
+     "size": 913889,
+     "sha256": "dfc026f56fd4918f1aca2135dfb7f7fb6ad49a827e19e04b12365a62c1f31564"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Manna Barua",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_Umm_al_maradem_island_Kuwait.jpg"
+  },
+  {
+   "id": "cf_sahara_dusk",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Sahara dusk",
+    "fr": "Crépuscule au Sahara",
+    "ar": "غروب الصحراء"
+   },
+   "thumb": "thumbs/cf_sahara_dusk.jpg",
+   "thumb_sha256": "f2c54470fdeb8fc96be3a5034c600f1b39e0c7ad6c2bec847ad53ed23e8823e2",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/cf_sahara_dusk.jpg",
+     "size": 187242,
+     "sha256": "3bcfde016eb8bd8598fe1f61250a8d935f19426bdc17f82f83e22b4fe1221156"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/cf_sahara_dusk.jpg",
+     "size": 277604,
+     "sha256": "9c82c58ea1722b3c81ed3129e4b8a41dc564cfa654e75cacdff0115ffe432f7c"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "tools/make_wallpapers.py"
+  },
+  {
+   "id": "desert_merzouga",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Merzouga dunes",
+    "fr": "Dunes de Merzouga",
+    "ar": "كثبان مرزوقة"
+   },
+   "thumb": "thumbs/desert_merzouga.jpg",
+   "thumb_sha256": "49275f7a79abec6ce8e5269def51c61acc194ca93ca7c517c8ed54530b3920ca",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/desert_merzouga.jpg",
+     "size": 247951,
+     "sha256": "47499ff7aa59500c52aa458a35c9bb82d7e0763d26d75bb30a115e6a1b9ec0e6"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/desert_merzouga.jpg",
+     "size": 534009,
+     "sha256": "fc673d9d1dcd58a5346d812d5f1e38599d1b5c8cbf8992437700dd66e2ce34e0"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Mustang Joe",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Merzouga_dunes_of_Morocco.jpg"
+  },
+  {
+   "id": "desert_dunes_clouds",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Dunes under clouds",
+    "fr": "Dunes sous les nuages",
+    "ar": "كثبان تحت الغيوم"
+   },
+   "thumb": "thumbs/desert_dunes_clouds.jpg",
+   "thumb_sha256": "0753b26d7922fc1012e1beefd8fb4e294c1ad9c296f4b59bbea0448684cfd598",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/desert_dunes_clouds.jpg",
+     "size": 188732,
+     "sha256": "b1fe3cc2da337bf462a6b4ec71a7fa58f7de21a2327fd579e3d2a4f3c78bdd3a"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/desert_dunes_clouds.jpg",
+     "size": 376974,
+     "sha256": "c7a43ef5971a079bdef17a81442bebd9ea562116284b4541b31f3531b8cb1a63"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Breanna Galley breannagalley",
+   "source": "https://commons.wikimedia.org/wiki/File:Desert_Dunes_in_New_Mexico_(Unsplash).jpg"
+  },
+  {
+   "id": "desert_namib",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Namib dunes",
+    "fr": "Dunes du Namib",
+    "ar": "كثبان ناميب"
+   },
+   "thumb": "thumbs/desert_namib.jpg",
+   "thumb_sha256": "c698ce7256827b12869c163291c7dcaf990bddbd9d13bfe5881e74f261cd034e",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/desert_namib.jpg",
+     "size": 295132,
+     "sha256": "8a6d269925a99c3095149bf65e2ab79fd12793c069e19e5de6eb2271af787bc8"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/desert_namib.jpg",
+     "size": 634074,
+     "sha256": "4655e5aa07c58e1aa6a318a1a8a21ed2848e0da699a48a445b5b7d55bc263e78"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Vicartb",
+   "source": "https://commons.wikimedia.org/wiki/File:Sossusvlei_Dunes_Namib.jpg"
+  },
+  {
+   "id": "desert_dusk",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Dunes at dusk",
+    "fr": "Dunes au crépuscule",
+    "ar": "كثبان عند الغسق"
+   },
+   "thumb": "thumbs/desert_dusk.jpg",
+   "thumb_sha256": "cbfcfd04297f0c4b550dbd9e2219d12cb401e077e68aa5d558284849f31a76b8",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/desert_dusk.jpg",
+     "size": 102507,
+     "sha256": "e0654c7b09d25cf575ea860c979dc43939ef8a2896d70ec94dbe36b5756b763a"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/desert_dusk.jpg",
+     "size": 269609,
+     "sha256": "d63f8208fc6505bab26d10ae017fd47cba3f01aeb3975c0f3a58014e4741e6e0"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Joe Mania joemania",
+   "source": "https://commons.wikimedia.org/wiki/File:Desert_Dunes_(Unsplash).jpg"
+  },
+  {
+   "id": "forest_sunrise",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Forest sunrise",
+    "fr": "Lever de soleil en forêt",
+    "ar": "شروق في الغابة"
+   },
+   "thumb": "thumbs/forest_sunrise.jpg",
+   "thumb_sha256": "0926eb5c51238f770b40b511a693546fec6978309aafb1dd3e702b78175d82da",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/forest_sunrise.jpg",
+     "size": 763205,
+     "sha256": "a5e2610c65f340852f9df7d694ace34358766f2a4d451e535a4a750b3bfd298c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/forest_sunrise.jpg",
+     "size": 1455358,
+     "sha256": "0f4a0cc19139b56e54f19e24c8ae7daeab75e47eaa31c89338aa416cdd0bd286"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Peter Heeling",
+   "source": "https://commons.wikimedia.org/wiki/File:Forest_sunrise.jpg"
+  },
+  {
+   "id": "forest_fog",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Misty forest",
+    "fr": "Forêt dans la brume",
+    "ar": "غابة في الضباب"
+   },
+   "thumb": "thumbs/forest_fog.jpg",
+   "thumb_sha256": "c2acce4a3ac21b4eef1f1e96f2c0d761ca1eac4b2d6140582efea6c02ddf78dc",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/forest_fog.jpg",
+     "size": 365404,
+     "sha256": "5c950876b79621c7b41622888d5ac30a1717b781868dfae1fde8af3c3b77ac75"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/forest_fog.jpg",
+     "size": 658548,
+     "sha256": "1aa21f79ccc688d32dcd4fcafff7d25f3dad5e3d99186f4c01f3d93b688141c3"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Jaymantri",
+   "source": "https://commons.wikimedia.org/wiki/File:Nature-forest-trees-fog.jpg"
+  },
+  {
+   "id": "forest_autumn_sky",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Autumn colours",
+    "fr": "Couleurs d'automne",
+    "ar": "ألوان الخريف"
+   },
+   "thumb": "thumbs/forest_autumn_sky.jpg",
+   "thumb_sha256": "132d1b1d1663cae58b853e821b9010ba4952a3342293b30d67e70d2006aa357d",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/forest_autumn_sky.jpg",
+     "size": 1071755,
+     "sha256": "fea1f28db8b4a15029e06343a0978c6e2fba3fcbad2087c3e38177db60cb4c93"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/forest_autumn_sky.jpg",
+     "size": 1979217,
+     "sha256": "70dc728bed2b43f75cdbce8f6816ac1dd52caf566e18c1cdb6ebf5f03e7e99c4"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Qasinka",
+   "source": "https://commons.wikimedia.org/wiki/File:2021_Forest_church_R%C3%B3wnica.jpg"
+  },
+  {
+   "id": "waterfall_peaceful",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Waterfall",
+    "fr": "Cascade",
+    "ar": "شلال"
+   },
+   "thumb": "thumbs/waterfall_peaceful.jpg",
+   "thumb_sha256": "009a0ac2add73f3d0080fb322fe9f3d414105a0d8e512c5c5da964c59d805b54",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/waterfall_peaceful.jpg",
+     "size": 641043,
+     "sha256": "8291a25b2098c5dbf6c3a5ba6af2c59adb8feb06901530aa446037616fab10e2"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/waterfall_peaceful.jpg",
+     "size": 1281964,
+     "sha256": "b4ec9267fd35d1fc20599772f44b449188583665efccb68a28fb740226ded886"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Jeffrey Workman jeffreyp",
+   "source": "https://commons.wikimedia.org/wiki/File:Peaceful_waterfall_(Unsplash).jpg"
+  },
+  {
+   "id": "lavender_mount_hood",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Lavender valley",
+    "fr": "Vallée de lavande",
+    "ar": "وادي الخزامى"
+   },
+   "thumb": "thumbs/lavender_mount_hood.jpg",
+   "thumb_sha256": "e013ee4ab7e0ea3787d7dcf2520944b222c6e9cdbf60593ba41e096b8f40a611",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/lavender_mount_hood.jpg",
+     "size": 551993,
+     "sha256": "79ceb7aecc5ac3638cd09bf6aac39b914b43fca71b48f460fb5763dfb05ac24f"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/lavender_mount_hood.jpg",
+     "size": 1003964,
+     "sha256": "86ffc586f6e4c8dcda0129ebcf55983ea61196e2437f08b73df5097022bdb326"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "icetsarina from United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Lavender_Valley,_Mt._Hood,_Oregon_(35632412491).jpg"
+  },
+  {
+   "id": "lavender_rows",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Lavender field",
+    "fr": "Champ de lavande",
+    "ar": "حقل الخزامى"
+   },
+   "thumb": "thumbs/lavender_rows.jpg",
+   "thumb_sha256": "9741cb0cd7bfac265918dadb829e69656996930e09da10087d492ea6d4a69abe",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/lavender_rows.jpg",
+     "size": 678516,
+     "sha256": "264d0f0c5e53e91c15148a9a1b0fccc4474d39db625ae7950f6d8de954e073e9"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/lavender_rows.jpg",
+     "size": 1230484,
+     "sha256": "2a6f8aa3f845928c2c8c30a52473bdde8dccf4b20550f5f8316e92cebd7b5373"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Bonnie Moreland from Oregon, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Lavender_field_and_railings,_Oregon_-_Flickr_-_Bonnie_Moreland_(free_images).jpg"
+  },
+  {
+   "id": "autumn_from_above",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Autumn from above",
+    "fr": "L'automne vu du ciel",
+    "ar": "الخريف من الأعلى"
+   },
+   "thumb": "thumbs/autumn_from_above.jpg",
+   "thumb_sha256": "2954fc7818a76748994334eba58efb96b73d36d593dfba81404fa087a21e60fd",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/autumn_from_above.jpg",
+     "size": 1009126,
+     "sha256": "f81bcb216e2704a7b3de298ddbcd65946d8e50653e22b603d8ecfa0a512bf02c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/autumn_from_above.jpg",
+     "size": 1914928,
+     "sha256": "33a2529e7e4d735dc780477f14a071c5465d3c0d439f793fd1613036cb7804a4"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Layne Lawson laynelawson",
+   "source": "https://commons.wikimedia.org/wiki/File:Beautiful_autumn_forest_(Unsplash).jpg"
+  },
+  {
+   "id": "autumn_hills",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Autumn hills",
+    "fr": "Collines d'automne",
+    "ar": "تلال الخريف"
+   },
+   "thumb": "thumbs/autumn_hills.jpg",
+   "thumb_sha256": "ab90777c731187ad5ab676f316522af441be56739018b13945805248c7fcdc2e",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/autumn_hills.jpg",
+     "size": 722282,
+     "sha256": "e47a7a9e07159506874d18974c52250931a243c2e1c2fa40cfc042a94037177e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/autumn_hills.jpg",
+     "size": 1464984,
+     "sha256": "54a6ee0e4e9a6b6603c11e3e944fca87dd47be36c0a5189fc7dfcd71d2ae0ea2"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "source": "https://commons.wikimedia.org/wiki/File:Autumn_forest_near_Avenue_du_Bourg-Royal,_Quebec_City.jpg"
+  },
+  {
+   "id": "autumn_sunrays",
+   "version": 1,
+   "category": "landscapes",
+   "title": {
+    "en": "Sunrays in the woods",
+    "fr": "Rayons de soleil dans les bois",
+    "ar": "أشعة الشمس في الغابة"
+   },
+   "thumb": "thumbs/autumn_sunrays.jpg",
+   "thumb_sha256": "f5065a08c634d3a9c6d2fca8b71288aff66bed61f1b3936136b6ec2dd785f561",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/autumn_sunrays.jpg",
+     "size": 539375,
+     "sha256": "12248d913c85283f51cdf193c71e23d10a23b41416ad627b4c7229cbd3a94b26"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/autumn_sunrays.jpg",
+     "size": 1069382,
+     "sha256": "e304726602e37cc93518d1c3b530335350f0d465322e366a9267a8e542c2536f"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Ricardo Gomez Angel ripato",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunrays_in_an_autumn_forest_(Unsplash).jpg"
+  },
+  {
+   "id": "cf_lowpoly_mountains",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Mountains",
+    "fr": "Montagnes",
+    "ar": "الجبال"
+   },
+   "thumb": "thumbs/cf_lowpoly_mountains.jpg",
+   "thumb_sha256": "9d521775bb26d78da6a7f99d6dc63b38de672c0dfaaae951d7df459a967e560a",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/cf_lowpoly_mountains.jpg",
+     "size": 166130,
+     "sha256": "8f5f6a3cc43a8a95eb22fe5141645a2f8f0cb20fe266b8631a3d89ee8807afa3"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/cf_lowpoly_mountains.jpg",
+     "size": 241624,
+     "sha256": "3e43d5901eb54b98168f9db27a4e3d25a715af64b242d6de1abfea7036bd8703"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "tools/make_wallpapers.py"
+  },
+  {
+   "id": "mountain_lake_autumn",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Mountain lake",
+    "fr": "Lac de montagne",
+    "ar": "بحيرة جبلية"
+   },
+   "thumb": "thumbs/mountain_lake_autumn.jpg",
+   "thumb_sha256": "61e01eda47e9c8124493118cd5b864131f48915669c9866648e252685647d7c6",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_lake_autumn.jpg",
+     "size": 456286,
+     "sha256": "c7d06c48e6f5fbd2aa673747d1f07a595238d6210a8d867ebb85e52d894bfe8a"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_lake_autumn.jpg",
+     "size": 785508,
+     "sha256": "670ea3a831611346e0bcdbc70502fefe62e7c9743eef5c5a2208e665dbb8203a"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Aleksandra Boguslawska aleksandraboguslawska",
+   "source": "https://commons.wikimedia.org/wiki/File:Mountain_lake_(Unsplash).jpg"
+  },
+  {
+   "id": "mountain_lake_clouds",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Clouds on the lake",
+    "fr": "Nuages sur le lac",
+    "ar": "غيوم على البحيرة"
+   },
+   "thumb": "thumbs/mountain_lake_clouds.jpg",
+   "thumb_sha256": "d6a9b5585b9c87dd05cff7a84de8a37972ac53a60dc5c6a424a1196c738e10f2",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_lake_clouds.jpg",
+     "size": 398121,
+     "sha256": "d0f796b54566ad24ea6bdcd645d561f2587c3016ffa8d929c0536009893feb2f"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_lake_clouds.jpg",
+     "size": 749655,
+     "sha256": "f191ff39a1baf2f1fce85ea7a3eac44a8c21fad6c6bcf9b8c36aa2e70e5df002"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Ales Krivec aleskrivec",
+   "source": "https://commons.wikimedia.org/wiki/File:Clouds_mirrored_in_a_mountain_lake_(Unsplash).jpg"
+  },
+  {
+   "id": "mountain_lake_turquoise",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Turquoise lake",
+    "fr": "Lac turquoise",
+    "ar": "بحيرة فيروزية"
+   },
+   "thumb": "thumbs/mountain_lake_turquoise.jpg",
+   "thumb_sha256": "238e14c2169e784ee5ea771b4955fd015834eb200b7b087a46988593fd37afb0",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_lake_turquoise.jpg",
+     "size": 451672,
+     "sha256": "67735b40411af53cfa22654014e9451366a57fc75fb028e40701b27665b294bf"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_lake_turquoise.jpg",
+     "size": 863632,
+     "sha256": "76cbe7f4c4a5484e780e6a61a23981aa5230dd5e1cdd8b3810feef075898ac8e"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Matheus Bandoch mbandoch",
+   "source": "https://commons.wikimedia.org/wiki/File:Kayaks_on_a_mountain_lake_(Unsplash).jpg"
+  },
+  {
+   "id": "mountain_lake_ripples",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Peaks at dawn",
+    "fr": "Sommets à l'aube",
+    "ar": "قمم عند الفجر"
+   },
+   "thumb": "thumbs/mountain_lake_ripples.jpg",
+   "thumb_sha256": "500e3d4ee901d8519e9bb7eb2431c6cc92d20b52951e4ab13d0edddd7e1d047a",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_lake_ripples.jpg",
+     "size": 314420,
+     "sha256": "954b1db8d37a2327914577dee2be7b7554ed4dc10ee670ab1837a18b289a2032"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_lake_ripples.jpg",
+     "size": 684998,
+     "sha256": "fbea31ab01c5c796ceefe8bf19914d891f18af9d498f542957154736c622d656"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Braxton Stuntz braxton",
+   "source": "https://commons.wikimedia.org/wiki/File:Ripples_on_a_mountain_lake_(Unsplash).jpg"
+  },
+  {
+   "id": "mountain_valley_dam",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Alpine valley",
+    "fr": "Vallée alpine",
+    "ar": "وادٍ جبلي"
+   },
+   "thumb": "thumbs/mountain_valley_dam.jpg",
+   "thumb_sha256": "65a83533793441926c7861fa58e1c6cb812520239aad4246514ba7a01c1a788f",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_valley_dam.jpg",
+     "size": 728295,
+     "sha256": "d290ce6e4189638b3b1098bb3432bd25ff17315ed064d3ee331bbc6e1083568c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_valley_dam.jpg",
+     "size": 1589601,
+     "sha256": "dddfd9610c1407ca79b3f9ef7aafa5cc81f12a9d5740c5a42321a65035ad09f1"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Paul Gilmore",
+   "source": "https://commons.wikimedia.org/wiki/File:Mountain_lake_dam.jpg"
+  },
+  {
+   "id": "mountain_lake_snowcap",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Snow-capped peak",
+    "fr": "Sommet enneigé",
+    "ar": "قمة مكسوة بالثلج"
+   },
+   "thumb": "thumbs/mountain_lake_snowcap.jpg",
+   "thumb_sha256": "83e266feb7cfefdea9f76a79929407d155b8326d7f944890a5d925fba7238738",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_lake_snowcap.jpg",
+     "size": 303885,
+     "sha256": "01b2e1423280900887df38ca1818b9034ce501416e17f1d7581308694dd525ee"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_lake_snowcap.jpg",
+     "size": 595379,
+     "sha256": "687082f3495bb42112e8691f02a80419eb9431815efb1d25b03e92d8b69745c3"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Bonnie Moreland",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Mountain_Landscape.jpg"
+  },
+  {
+   "id": "mountain_alps_lookout",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Alpine lookout",
+    "fr": "Belvédère alpin",
+    "ar": "مطل جبلي"
+   },
+   "thumb": "thumbs/mountain_alps_lookout.jpg",
+   "thumb_sha256": "ed29d50e2436a784741a98d38a8a91f5fa361a939e21f7da501282cf4194d80e",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_alps_lookout.jpg",
+     "size": 715063,
+     "sha256": "c7e6c765fbc276d15a33a932d01e890192aeab8000bf51f6512bef37e2bc12e8"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_alps_lookout.jpg",
+     "size": 1312749,
+     "sha256": "57161d25bf147b8180792ca5d15635186cc35b449b4a4606a48032a1cf2007c9"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Thisik",
+   "source": "https://commons.wikimedia.org/wiki/File:Lookout_in_Alps_(Germany)_01.jpg"
+  },
+  {
+   "id": "mountain_eibsee",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Eibsee lake",
+    "fr": "Lac Eibsee",
+    "ar": "بحيرة آيبزي"
+   },
+   "thumb": "thumbs/mountain_eibsee.jpg",
+   "thumb_sha256": "db4372fc7eaaa66130fbc44b84a106ad433eb38d470ba6faebda4c979ce97eaf",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_eibsee.jpg",
+     "size": 411438,
+     "sha256": "22f64f3f5df75ff9e2e51428a9d81c304ec75b8a7cc82aa6cb9b21136d3b2fee"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_eibsee.jpg",
+     "size": 766444,
+     "sha256": "1e5f0d3edf97d51aad87b4090c8a736343d1992f3c4068a3db836052b7cbaef5"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Thisik",
+   "source": "https://commons.wikimedia.org/wiki/File:Eibsee_lake,_Alps,_Germany_03.jpg"
+  },
+  {
+   "id": "mountain_marmolada",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Marmolada",
+    "fr": "Marmolada",
+    "ar": "مارمولادا"
+   },
+   "thumb": "thumbs/mountain_marmolada.jpg",
+   "thumb_sha256": "c4d5d01c9644ce6dd62971e94ab3c0e576aea8dda8bbe579c60e416ff15a878a",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_marmolada.jpg",
+     "size": 475712,
+     "sha256": "560b3d375a7c997a6cfdb8feb4d4bb8cd4957321e73738208c35988859a5e11e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_marmolada.jpg",
+     "size": 868226,
+     "sha256": "a4931f9a00078840a458c225a9b798299bdb6e3acc57bcedf6333515acead638"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Marco Bonomo",
+   "source": "https://commons.wikimedia.org/wiki/File:Marmolada,_Italy.jpg"
+  },
+  {
+   "id": "mountain_fjord",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Snowy fjord",
+    "fr": "Fjord enneigé",
+    "ar": "مضيق مثلج"
+   },
+   "thumb": "thumbs/mountain_fjord.jpg",
+   "thumb_sha256": "dd959409e427dcd2f2d679dd89992e3433de1c0683ee6f8174bda61db99c3197",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_fjord.jpg",
+     "size": 219735,
+     "sha256": "e53c07d39621eee32803e93096f867ba3ffc7a18c080aa0981b2d9ddab8d9118"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_fjord.jpg",
+     "size": 471414,
+     "sha256": "40ed863b984b676fd387bb790cf8a677b7b72a182f1be06255569c2dbac49ebd"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Jake Hills jakehills",
+   "source": "https://commons.wikimedia.org/wiki/File:Snow_covered_mountains_with_reflection_(Unsplash).jpg"
+  },
+  {
+   "id": "mountain_annapurna",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Annapurna range",
+    "fr": "Massif des Annapurnas",
+    "ar": "سلسلة أنابورنا"
+   },
+   "thumb": "thumbs/mountain_annapurna.jpg",
+   "thumb_sha256": "3f91c4d0cbcc7e6572238116cab330532574c4dcb06d00d9c6eb8a5490a501e1",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_annapurna.jpg",
+     "size": 504783,
+     "sha256": "8e1a72807b9184efcac7b766fef49f1ce80a4de35f22acdf118f48d59d981de3"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_annapurna.jpg",
+     "size": 932153,
+     "sha256": "601afdd5d40e234f5b394175dc5228273604d8aabb6e20726b234f4e761a6a31"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Ali Sabbagh",
+   "source": "https://commons.wikimedia.org/wiki/File:Snowy_Annapurna_Range_-_panorama.jpg"
+  },
+  {
+   "id": "mountain_misty_ridges",
+   "version": 1,
+   "category": "mountains",
+   "title": {
+    "en": "Misty ridges",
+    "fr": "Crêtes dans la brume",
+    "ar": "قمم في الضباب"
+   },
+   "thumb": "thumbs/mountain_misty_ridges.jpg",
+   "thumb_sha256": "2f52f76a77943cd352e1a2cd67cdbc349c9882fec536b2b76c171a336b446f92",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/mountain_misty_ridges.jpg",
+     "size": 213794,
+     "sha256": "aedb5da0c89d36b1d9249c3a54ad3a23da06ae5cf71dc84c606f17a1fb77d6f6"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/mountain_misty_ridges.jpg",
+     "size": 455146,
+     "sha256": "a228bd6b074c5c7be28416f7be529038806aed934b3bc7bd46dfefe61567e8ae"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Dktue",
+   "source": "https://commons.wikimedia.org/wiki/File:View_in_an_easterly_direction_towards_the_Western_Alps_at_the_location_of_Grenoble.jpg"
+  },
+  {
+   "id": "cf_neon_city",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "Neon city",
+    "fr": "Ville néon",
+    "ar": "مدينة النيون"
+   },
+   "thumb": "thumbs/cf_neon_city.jpg",
+   "thumb_sha256": "4297d8f9c54582bef2abb3e755d2c399ef9f0d07759ab36a60ed5d876fbb2887",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/cf_neon_city.jpg",
+     "size": 272182,
+     "sha256": "5c044a8144daed69254fd78e082d68c1406ec71da27d673b49059cef1e5549f0"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/cf_neon_city.jpg",
+     "size": 404616,
+     "sha256": "b83291da3b64602c0ab587adf58653e27113e10744a1c32776995352a3e909bd"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "tools/make_wallpapers.py"
+  },
+  {
+   "id": "city_harbour_night",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "Harbour at night",
+    "fr": "Port de nuit",
+    "ar": "ميناء ليلا"
+   },
+   "thumb": "thumbs/city_harbour_night.jpg",
+   "thumb_sha256": "102b15e5b950c9b609c85c0d640a5da92cbe2904fad54965b9bd67e179325382",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/city_harbour_night.jpg",
+     "size": 400558,
+     "sha256": "86ebce35630506b61352bd92cd1f2a6df3535d25936a01c54b0464ef7517dfb8"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/city_harbour_night.jpg",
+     "size": 762454,
+     "sha256": "9bed6ccb440cd34516e67e2e70fe05c4fcc6831be8b7eaf3b14ce489e1490cba"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Zoltan Kovacs kovacsz1",
+   "source": "https://commons.wikimedia.org/wiki/File:City_from_docks_at_night_(Unsplash).jpg"
+  },
+  {
+   "id": "city_toronto_night",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "Toronto skyline",
+    "fr": "Toronto de nuit",
+    "ar": "أفق تورونتو ليلا"
+   },
+   "thumb": "thumbs/city_toronto_night.jpg",
+   "thumb_sha256": "4ff211887b77a0704a44b60bba941f5851f2b097f5ba41e293d5d3714738119a",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/city_toronto_night.jpg",
+     "size": 220366,
+     "sha256": "f856c186b85ae222b33e111b1c22cd269a5ba69bac7ce62eb4607474bb4b8b2c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/city_toronto_night.jpg",
+     "size": 410910,
+     "sha256": "8d12a340ffdb74539568725f6de15e405b83f71fd24dde27f0fa6ed61178b92d"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Andrew Gosine",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_skyline_of_Toronto,_Canada_374759.jpg"
+  },
+  {
+   "id": "city_taipei_blue",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "Taipei blue hour",
+    "fr": "Taipei à l'heure bleue",
+    "ar": "تايبيه في الساعة الزرقاء"
+   },
+   "thumb": "thumbs/city_taipei_blue.jpg",
+   "thumb_sha256": "00b47362ae1610f44d342453d7762d72b3fd65f8fb156ac24566c96a01d6cfbb",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/city_taipei_blue.jpg",
+     "size": 440207,
+     "sha256": "55b1b0c8f66170568990496efb5210e9be177f74abe6829185425a158edf757e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/city_taipei_blue.jpg",
+     "size": 850286,
+     "sha256": "3a2fe7d51e50178beb9da3b3130cce9a362a4da7a8dd765ad96cf449468520dc"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "HO JJ from Incheon, S. Korea",
+   "source": "https://commons.wikimedia.org/wiki/File:Taipei_city_skyline_20140721.jpg"
+  },
+  {
+   "id": "city_frankfurt_night",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "Frankfurt at night",
+    "fr": "Francfort de nuit",
+    "ar": "فرانكفورت ليلا"
+   },
+   "thumb": "thumbs/city_frankfurt_night.jpg",
+   "thumb_sha256": "708162c681e2c2747970c08b6ab0417b6cf03d9ff280d154e2a8b89d67fea523",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/city_frankfurt_night.jpg",
+     "size": 375928,
+     "sha256": "e9051d185a5761ab2e0ad7ea128c503314d34c6ab27fbff08bc5a5ca8f356094"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/city_frankfurt_night.jpg",
+     "size": 716531,
+     "sha256": "24aef421910769bc1bbea8e6f97bd1953109636fef3b3ff4c6461b97a134842f"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Leonhard Lenz",
+   "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_city_center_at_night_2019-09-13_12.jpg"
+  },
+  {
+   "id": "city_toronto_dusk",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "City at dusk",
+    "fr": "Ville au crépuscule",
+    "ar": "مدينة عند الغسق"
+   },
+   "thumb": "thumbs/city_toronto_dusk.jpg",
+   "thumb_sha256": "82721dd76b49221912e5b2c41667814f2a7de3c9d639a8d21704cdb6f9176e72",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/city_toronto_dusk.jpg",
+     "size": 362832,
+     "sha256": "1e9b5f5c1457fd2205d041b1a2bffff628840e740041eb80cf8ce584daeb7dab"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/city_toronto_dusk.jpg",
+     "size": 617711,
+     "sha256": "e462b6fdec698513044d1490da4225713fe9b3c96b0883573e8b02312e7fbf1c"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "TheWxResearcher",
+   "source": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_at_night_2024-08-23.jpg"
+  },
+  {
+   "id": "city_snowy_lights",
+   "version": 1,
+   "category": "night",
+   "title": {
+    "en": "Snowy town lights",
+    "fr": "Lumières sous la neige",
+    "ar": "أضواء بلدة مثلجة"
+   },
+   "thumb": "thumbs/city_snowy_lights.jpg",
+   "thumb_sha256": "9e1f97dcc08e4dff103a6c7331f5eaa5531e97f80bb9ebf9829a36c11d9ebcee",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/city_snowy_lights.jpg",
+     "size": 434688,
+     "sha256": "795c0dbe603813dab32a2d232f1417b1d962d55b024915e7e6d21f6969b14c6e"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/city_snowy_lights.jpg",
+     "size": 812275,
+     "sha256": "13827ba901097dd83bc1cdd7bb947dfda5d24986a91b75dc04e7271d6e81e559"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "source": "https://commons.wikimedia.org/wiki/File:Views_of_L%C3%A9vis_from_Quebec_City_(00123_20).jpg"
+  },
+  {
+   "id": "space_nebula_violet",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Violet nebula",
+    "fr": "Nébuleuse violette",
+    "ar": "سديم بنفسجي"
+   },
+   "thumb": "thumbs/space_nebula_violet.jpg",
+   "thumb_sha256": "fd9bf2e3aa4844ceb72bb7b24a19b20a377cf5e1d41f8877348d3cd1737a7c76",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/space_nebula_violet.jpg",
+     "size": 88947,
+     "sha256": "1fb73530b253c9336c0f76106a4a559c99deb0b00505a717a4f08ceb52b9ccb1"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/space_nebula_violet.jpg",
+     "size": 173774,
+     "sha256": "0d39139d9b9155b3d74e105964a2f915b60ce6e112369eeb18977b2546a64b08"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "space_nebula_blue",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Blue nebula",
+    "fr": "Nébuleuse bleue",
+    "ar": "سديم أزرق"
+   },
+   "thumb": "thumbs/space_nebula_blue.jpg",
+   "thumb_sha256": "da61c3392dc9fb6b73e2164a591039e6cc15eba1e496a4ff0fd68665a1c28c05",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/space_nebula_blue.jpg",
+     "size": 97102,
+     "sha256": "619812cf4120316ca9f6064ab67b42a9eb841e6b7029e346747a6faccd0c99b6"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/space_nebula_blue.jpg",
+     "size": 179490,
+     "sha256": "86559875ef691d70e3031445c2484e255a4a85ddadeb1ccab16ceea1430913fc"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "space_planet",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Blue planet",
+    "fr": "Planète bleue",
+    "ar": "كوكب أزرق"
+   },
+   "thumb": "thumbs/space_planet.jpg",
+   "thumb_sha256": "344168549d71c5327bb4c164113444585b46fc2ff134ad381273cd7789a3369e",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/space_planet.jpg",
+     "size": 92551,
+     "sha256": "877d23714389bb510e357a7b5fe04040137a092130ee8ec9136c46b9f83bccb0"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/space_planet.jpg",
+     "size": 180998,
+     "sha256": "101b6d5a32eb6600c673f952ed7768956bc079463aafeaef46b0d03264947fae"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "space_galaxy",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Spiral galaxy",
+    "fr": "Galaxie spirale",
+    "ar": "مجرة حلزونية"
+   },
+   "thumb": "thumbs/space_galaxy.jpg",
+   "thumb_sha256": "81afac19198cdc4d72cc41c1c77deca9663804404e423cda57bcffa89f5a697b",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/space_galaxy.jpg",
+     "size": 85150,
+     "sha256": "6466a161b8b3304a75a4076cde3042a26280184cbfc444e5fec695ee378ecd42"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/space_galaxy.jpg",
+     "size": 180213,
+     "sha256": "46cbd84035f7f64aaf6131ac5bf819b20801e8ffb2aae545e6cb2e9e2fbfb5d7"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "space_eclipse",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Eclipse",
+    "fr": "Éclipse",
+    "ar": "كسوف"
+   },
+   "thumb": "thumbs/space_eclipse.jpg",
+   "thumb_sha256": "889483a528a217ecd481a6afe46100bc29466e56e508b001e8c8385880d5f345",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/space_eclipse.jpg",
+     "size": 64852,
+     "sha256": "dc85874fc7fea9c9576ec1375eed2c2d1e6c0745ba1c6b24855e8faf8891479f"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/space_eclipse.jpg",
+     "size": 131937,
+     "sha256": "f36c6912f6a54191855634bd0a4bb29b4f0705ad7a4cef6a089380dea0ba4b6d"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "sky_milky_way_peaks",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Milky Way over peaks",
+    "fr": "Voie lactée sur les sommets",
+    "ar": "درب التبانة فوق القمم"
+   },
+   "thumb": "thumbs/sky_milky_way_peaks.jpg",
+   "thumb_sha256": "4a891353610bc4b37a33dd431285cfe69307dd41c9caaa396106d7b3b35e42ab",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sky_milky_way_peaks.jpg",
+     "size": 801186,
+     "sha256": "010edee7e031c0c6919972db42a74874744d014f19701d541390af525ccae089"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sky_milky_way_peaks.jpg",
+     "size": 1695545,
+     "sha256": "9d13ff3df366c728177fb566baa2d580624ad97b597f60fe51fbdd2a2711ccd9"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Taken by Deborah Lee Soltesz. Credit U.S. Forest Service Coconino National Forest.",
+   "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_the_San_Francisco_Peaks.jpg"
+  },
+  {
+   "id": "sky_milky_way",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Milky Way",
+    "fr": "Voie lactée",
+    "ar": "درب التبانة"
+   },
+   "thumb": "thumbs/sky_milky_way.jpg",
+   "thumb_sha256": "b101d9be322f033cd8cff4e7a66b80aedca5ca488152fc08143398b3d740da79",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sky_milky_way.jpg",
+     "size": 898223,
+     "sha256": "83567b1c8501db3754471ef6d676cbd44ba4787cb65898ca75be764c172ff1da"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sky_milky_way.jpg",
+     "size": 1908097,
+     "sha256": "dbfe43a4f7a435a9069dee44552ae3935659689df59ec34464e0f2fe0b1dab09"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "FelixMittermeier",
+   "source": "https://commons.wikimedia.org/wiki/File:V%C3%ADa-L%C3%A1ctea-estrellas-cielo-nocturno.jpg"
+  },
+  {
+   "id": "sky_milky_way_arch",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Milky Way arch",
+    "fr": "Arche de la Voie lactée",
+    "ar": "قوس درب التبانة"
+   },
+   "thumb": "thumbs/sky_milky_way_arch.jpg",
+   "thumb_sha256": "9f9a7b5c12f7a420e69ec41e0f8c772b0dd089ece7ddfdf7b9c83bbd5d1654f3",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sky_milky_way_arch.jpg",
+     "size": 374004,
+     "sha256": "77e23c31c049381cd991c5836bb19b1cc4e89dee66a9de29fe488f9b6b7eedcb"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sky_milky_way_arch.jpg",
+     "size": 591020,
+     "sha256": "583d673cf710f47515afd7f983c395e756a8d7a9632dc012de662666f0b32657"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Paul Stewart",
+   "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_the_Sealy_range.jpg"
+  },
+  {
+   "id": "sky_aurora_lofoten",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Aurora over Lofoten",
+    "fr": "Aurore sur les Lofoten",
+    "ar": "الشفق فوق لوفوتين"
+   },
+   "thumb": "thumbs/sky_aurora_lofoten.jpg",
+   "thumb_sha256": "be69a5a66c58c174a4028e72196e87b0dd3b37d810cbe36589c04beca0d4dda3",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sky_aurora_lofoten.jpg",
+     "size": 269816,
+     "sha256": "80a5d0276320c1228337b1185664db1f04df8f29bd36d5c576f973607a2e1204"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sky_aurora_lofoten.jpg",
+     "size": 666685,
+     "sha256": "33ae70b19de09c972d156c24ea25a4179695552fce325c784061a381ea2284fb"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Johannes Groll followhansi",
+   "source": "https://commons.wikimedia.org/wiki/File:Lofoten,_Norway_(Unsplash).jpg"
+  },
+  {
+   "id": "sky_aurora_cabin",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Aurora and cabin",
+    "fr": "Aurore et chalet",
+    "ar": "الشفق وكوخ"
+   },
+   "thumb": "thumbs/sky_aurora_cabin.jpg",
+   "thumb_sha256": "0f94c745a6fd2bb1616824209023732ac24b0652f2377012fa8d5e22b71433a9",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sky_aurora_cabin.jpg",
+     "size": 297927,
+     "sha256": "36cb24820368e67711e8d9a5c81ce535916148ca55c58fe1b443646cd7ea9c78"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sky_aurora_cabin.jpg",
+     "size": 553301,
+     "sha256": "cd27afd02b0bcfa7b7da210f8eb77666158d86896f36a8671cc5757cc958bcf4"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "Stefan Stefancik",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_over_Kirkenes,_Norway.jpg"
+  },
+  {
+   "id": "sky_aurora_colours",
+   "version": 1,
+   "category": "space",
+   "title": {
+    "en": "Aurora colours",
+    "fr": "Couleurs d'aurore",
+    "ar": "ألوان الشفق"
+   },
+   "thumb": "thumbs/sky_aurora_colours.jpg",
+   "thumb_sha256": "55d802d944f7bc331b96bd3a2528eb6340552110b0c16835f8373cf5a9c7fbaf",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/sky_aurora_colours.jpg",
+     "size": 102284,
+     "sha256": "4d9df445f6393b56029e4d4f864ed96ea1ee438a28561528f2129a542769d54c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/sky_aurora_colours.jpg",
+     "size": 307955,
+     "sha256": "cf7b988a2c8e644fc75096797b22ffcdb30a842ab611fb57b104e20a539582c1"
+    }
+   ],
+   "licence": "CC0 1.0",
+   "author": "FritzchensFritz",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_%C3%BCber_Berlin_202410_DSC04359.jpg"
+  },
+  {
+   "id": "cf_aurora",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "Aurora",
+    "fr": "Aurore",
+    "ar": "الشفق"
+   },
+   "thumb": "thumbs/cf_aurora.jpg",
+   "thumb_sha256": "747c3f25f8e5a327945aa8dc0ab9a52bfff4caa0d8d1483b7065b758c02f2b83",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/cf_aurora.jpg",
+     "size": 187660,
+     "sha256": "ea70641816e8feef67633555d2d63095b2d1367af81afb1b09eb515a3bc42fcf"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/cf_aurora.jpg",
+     "size": 277573,
+     "sha256": "f169d701bc6ac8b3cf3455e22833e92c4f7b19257583198bac53dcfff2a4555a"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "tools/make_wallpapers.py"
+  },
+  {
+   "id": "cf_carbon_sport",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "Carbon sport",
+    "fr": "Carbone sport",
+    "ar": "كربون رياضي"
+   },
+   "thumb": "thumbs/cf_carbon_sport.jpg",
+   "thumb_sha256": "30d3f73de44365eb2da12e6b66edce3ea53e65899ceef82be60e2554dbdf61b2",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/cf_carbon_sport.jpg",
+     "size": 247720,
+     "sha256": "0d5e1e0ccc018f4bed4a86ee693281ec0070d17baa01e9febc95a4284e90ded2"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/cf_carbon_sport.jpg",
+     "size": 358648,
+     "sha256": "78ce115c70eee9b2d373718b5557d446e0f2b68265549ff52613ddbbd6de0328"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "tools/make_wallpapers.py"
+  },
+  {
+   "id": "dark_waves",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "Night waves",
+    "fr": "Vagues de nuit",
+    "ar": "أمواج ليلية"
+   },
+   "thumb": "thumbs/dark_waves.jpg",
+   "thumb_sha256": "847896ea6d8a421b8d2063d4617c829b81cadb65b94247972f742445d713fb80",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/dark_waves.jpg",
+     "size": 75414,
+     "sha256": "37e3d8dd504476c862922a5edb282a2076cf27827c9695679315132447053078"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/dark_waves.jpg",
+     "size": 119721,
+     "sha256": "91481d76097307e691a91eb13b7341f3754356fe7fc2bf051cfabb0ce8e8d357"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "dark_contours",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "Contour lines",
+    "fr": "Courbes de niveau",
+    "ar": "خطوط الكنتور"
+   },
+   "thumb": "thumbs/dark_contours.jpg",
+   "thumb_sha256": "2ee10cb20b523fa762b4ff072afbf4b48559e9359bcfeb1acfbfd6359e221cc4",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/dark_contours.jpg",
+     "size": 369608,
+     "sha256": "f57272b9d0065c342db807a84952724bca1ec59a038e51bbd59ec512d2dd7ca4"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/dark_contours.jpg",
+     "size": 513357,
+     "sha256": "3f76d143107b51344a9da9d8f4d222c03e0528b81eaa69dc8d689cdc7bdc60ce"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "dark_bokeh",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "City lights blur",
+    "fr": "Lumières floues",
+    "ar": "أضواء ضبابية"
+   },
+   "thumb": "thumbs/dark_bokeh.jpg",
+   "thumb_sha256": "0a339bb61f8bbabb9cb07a07026c83d84b8904e88381a373617ea9bebdef587f",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/dark_bokeh.jpg",
+     "size": 40657,
+     "sha256": "10aa5fc1977400b64e71a839c9b130d68b8df48fff9896e468903a8b2e440d95"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/dark_bokeh.jpg",
+     "size": 65933,
+     "sha256": "909c8f8888ed6a8101fea0dc1c806d2e1f0f82f3b59ba649b9f37c36a7033896"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "dark_mesh",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "Deep colours",
+    "fr": "Couleurs profondes",
+    "ar": "ألوان عميقة"
+   },
+   "thumb": "thumbs/dark_mesh.jpg",
+   "thumb_sha256": "9d4aa0704c272225b93a975d0267b5b929eee3e617eeeb4a2a3705350596241a",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/dark_mesh.jpg",
+     "size": 70042,
+     "sha256": "28c4490413f6b4891e2ec26230c04174c15b168f362596f5e7207485de1ffb1c"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/dark_mesh.jpg",
+     "size": 132433,
+     "sha256": "bbe3b805d14decc2d3ba614e09c2165a3c3a4a05c0358fccebc3a1261842e160"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  },
+  {
+   "id": "dark_lowpoly",
+   "version": 1,
+   "category": "abstract",
+   "title": {
+    "en": "Dark facets",
+    "fr": "Facettes sombres",
+    "ar": "أوجه داكنة"
+   },
+   "thumb": "thumbs/dark_lowpoly.jpg",
+   "thumb_sha256": "e6b44cc43ad0d375ac3ab51f6ce5f50525ef7b58214dee6fc53cd0427c573a48",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/dark_lowpoly.jpg",
+     "size": 37177,
+     "sha256": "e48c39d25c5ef9c90a5f1d3d8ec65a65ac2d5f7427972f43a6a73036fb6e2118"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/dark_lowpoly.jpg",
+     "size": 60276,
+     "sha256": "d186c435a809cfd01e4a9a33a9b92ef82583e13cebc5df61e8ae650d3c250798"
+    }
+   ],
+   "licence": "RayOn original (own work)",
+   "author": "ColdFire / RayOn",
+   "source": "wallpapers/tools/make_art.py"
+  }
+ ],
+ "base": "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/wallpapers/"
+}

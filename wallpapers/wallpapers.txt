@@ -1,0 +1,10 @@
+# RayOn wallpaper catalog. Signed: editing any line breaks it. Change index.json, then sign again.
+format=1
+kind=wallpapers
+app=dev.coldfire.rayon
+version=3
+index=index.json
+index_sha256=30b193307a5d2add5ce5e2a9e7fceee193b0f35fc5b3af6612e1ac19904bfbb9
+index_size=73787
+issued=2026-12-04T10:01:31Z
+sig=MEYCIQCBLd43eOwhzCvMCUyXoHGLkco2HJH/JeTVCYlV58UQbAIhAKW73mC7RosTkfOgTspNfUlkC4onKHwRDKFmAtCnXoUa
