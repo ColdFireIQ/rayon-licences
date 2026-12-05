@@ -1,5 +1,5 @@
 {
-    "version":  61,
+    "version":  62,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -588,6 +588,38 @@
                      "size":  167405550,
                      "icon":  "icons/app.revanced.android.youtube.png",
                      "icon_sha256":  "61d06fade8d74a941e2f1780be73ab3453d0290212eac904feb49dbdf7d783a4"
+                 },
+                 {
+                     "package":  "com.waze",
+                     "title":  {
+                                   "en":  "Waze",
+                                   "fr":  "Waze",
+                                   "ar":  "Waze"
+                               },
+                     "summary":  {
+                                     "en":  "Live traffic and navigation.",
+                                     "fr":  "Navigation et trafic en temps réel.",
+                                     "ar":  "ملاحة وحركة مرور مباشرة."
+                                 },
+                     "version_code":  1030629,
+                     "version_name":  "5.9.5.4",
+                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.waze/5.9.5.4/base.apk",
+                     "sha256":  "a834148a2e2709eb3b90f208f76584f0b7fab81173a20ab884b51b54e68a928a",
+                     "size":  83559996,
+                     "files":  [
+                                   {
+                                       "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.waze/5.9.5.4/base.apk",
+                                       "sha256":  "a834148a2e2709eb3b90f208f76584f0b7fab81173a20ab884b51b54e68a928a",
+                                       "size":  60522927
+                                   },
+                                   {
+                                       "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.waze/5.9.5.4/split_config.arm64_v8a.apk",
+                                       "sha256":  "cfd44f88ab7278e2440cecd58121b8f690829820d640bd82f90cb2c5c5c1d6ae",
+                                       "size":  23037069
+                                   }
+                               ],
+                     "icon":  "icons/com.waze.png",
+                     "icon_sha256":  "b396f720a7eac6d988e7ef38efcb49028e9d99c54598d7033dc6fe8f2279dfd9"
                  }
              ]
 }
