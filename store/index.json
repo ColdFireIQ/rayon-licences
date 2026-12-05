@@ -1,5 +1,5 @@
 {
-    "version":  54,
+    "version":  55,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -145,22 +145,6 @@
                      "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.esaba.downloader/2.0.4-ForAmazonFireDevices/base.apk",
                      "sha256":  "e699ea1aa7b0a42291bdd650cf286f37b27be503082fce975d73b441f1b533a7",
                      "size":  9827376
-                 },
-                 {
-                     "package":  "com.estrongs.android.pop",
-                     "title":  {
-                                   "en":  "ES File Explorer"
-                               },
-                     "summary":  {
-
-                                 },
-                     "version_code":  15036,
-                     "version_name":  "4.4.2.2.1",
-                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.estrongs.android.pop/4.4.2.2.1/base.apk",
-                     "sha256":  "0f9f18684653696b1146700046f12e313c01e9fd5b794db35f6ba913cbc7c853",
-                     "size":  36858203,
-                     "icon":  "icons/com.estrongs.android.pop.png",
-                     "icon_sha256":  "82672572ac96972a9e4e56717258c0651d296e707ae49309ce6bf81630ce3159"
                  },
                  {
                      "package":  "com.google.android.projection.gearhead",
@@ -619,7 +603,9 @@
                      "file":  "apps/dev.coldfire.rayon.garage.starray-0.4.0-starray.apk",
                      "sha256":  "fe676ec901c4986feb971d63dca9ba5ea2745ab05e5f8c71f39b2088642be277",
                      "size":  195391,
-                     "cars": [ "FX11-A2" ],
+                     "cars":  [
+                                  "FX11-A2"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.garage.starray.png",
                      "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
                  }
