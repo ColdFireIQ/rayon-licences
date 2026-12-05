@@ -1,5 +1,5 @@
 {
-    "version":  57,
+    "version":  58,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -365,22 +365,6 @@
                      "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/sa.edu.ksu.Ayat/4.0.1/base.apk",
                      "sha256":  "f15f1b40cfb550e929cb7ba37b0364512ee1def05f051b7dcfe111f5f5e848a2",
                      "size":  10624739
-                 },
-                 {
-                     "package":  "xyz.netfly",
-                     "title":  {
-                                   "en":  "NETFLY"
-                               },
-                     "summary":  {
-
-                                 },
-                     "version_code":  1,
-                     "version_name":  "2.4.0",
-                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/xyz.netfly/2.4.0/base.apk",
-                     "sha256":  "7d67c9ca5636c9b11c20542537da1e9e53967b6c29b0b068e332733d3095f82c",
-                     "size":  60658121,
-                     "icon":  "icons/xyz.netfly.png",
-                     "icon_sha256":  "3e474dfc1c5965e8fb2dd478601613505a269aec8dc84cd44bfe42f1321e3793"
                  },
                  {
                      "package":  "com.cybercat.acbridge",
