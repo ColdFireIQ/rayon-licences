@@ -1,5 +1,5 @@
 {
-    "version":  60,
+    "version":  61,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -568,6 +568,26 @@
                      "size":  105561934,
                      "icon":  "icons/app.revanced.android.gms.png",
                      "icon_sha256":  "14d848c66bac9674e63f946e8e931127093f236d81ce457e1c17494f1f02a90f"
+                 },
+                 {
+                     "package":  "app.revanced.android.youtube",
+                     "title":  {
+                                   "en":  "YouTube",
+                                   "fr":  "YouTube",
+                                   "ar":  "YouTube"
+                               },
+                     "summary":  {
+                                     "en":  "No ads, plays in a small window over the home screen. Needs microG.",
+                                     "fr":  "Sans pub, lecture en petite fenêtre sur l\u0027écran d\u0027accueil. Nécessite microG.",
+                                     "ar":  "بدون إعلانات، يعمل في نافذة صغيرة فوق الشاشة الرئيسية. يتطلب microG."
+                                 },
+                     "version_code":  1553866176,
+                     "version_name":  "20.14.43",
+                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.14.43/app.revanced.android.youtube.apk",
+                     "sha256":  "c3c511a470753233e185734a5267b74bf263e6c6917489e863c69fef3635fdaf",
+                     "size":  167405550,
+                     "icon":  "icons/app.revanced.android.youtube.png",
+                     "icon_sha256":  "61d06fade8d74a941e2f1780be73ab3453d0290212eac904feb49dbdf7d783a4"
                  }
              ]
 }
