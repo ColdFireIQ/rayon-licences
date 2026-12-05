@@ -1,5 +1,5 @@
 {
-    "version":  59,
+    "version":  60,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -548,6 +548,26 @@
                               ],
                      "icon":  "icons/dev.coldfire.rayon.garage.starray.png",
                      "icon_sha256":  "9c4cead6eacb95be81d5bcbaed721c65c449b04db42d27c3759a74dcb7159257"
+                 },
+                 {
+                     "package":  "app.revanced.android.gms",
+                     "title":  {
+                                   "en":  "microG (for YouTube)",
+                                   "fr":  "microG (pour YouTube)",
+                                   "ar":  "microG (لـ YouTube)"
+                               },
+                     "summary":  {
+                                     "en":  "Needed by YouTube to sign in and play. Install it first.",
+                                     "fr":  "Nécessaire à YouTube pour la connexion et la lecture. À installer en premier.",
+                                     "ar":  "مطلوب لتشغيل YouTube وتسجيل الدخول. ثبّته أولاً."
+                                 },
+                     "version_code":  250932004,
+                     "version_name":  "0.3.13.2.250932",
+                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk",
+                     "sha256":  "62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65",
+                     "size":  105561934,
+                     "icon":  "icons/app.revanced.android.gms.png",
+                     "icon_sha256":  "14d848c66bac9674e63f946e8e931127093f236d81ce457e1c17494f1f02a90f"
                  }
              ]
 }
