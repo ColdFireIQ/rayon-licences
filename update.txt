@@ -1,15 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEYCIQDHPm1Hb985/HJRsshhRqdt/VCV5UOTw1xtMbNw5hZhwgIhAIiCIzs8eIB1IlElJfZagFz1QwozkSg5+EsNdMj3ZWs+
+# rsig=MEUCIDILcf877XbIaK0OS3A/6bHLLynSh9cqnxnuOzT0vSLaAiEAnP/KbXQhvtqIDcQmGVN/kxSsgD24ShoQr0zg1gJBbP8=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=127
-version_name=0.43.2
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.2.apk
-sha256=d7ad30b3bb69800ee5abdddd86146712bb647da4a55c215354059f3f6c668011
-size=9395005
-published=2026-12-04T11:43:51Z
-notes_en=✨ What's new in RayOn\n\n🖼️ 80+ new wallpapers: cartoons for kids, beaches, mountains, space…\n📱 Your own photo as wallpaper: scan, pick, done!\n🎙️ Pick your assistant's voice: female or male\n🚗 3D car: no longer hides the Wi-Fi menu or your widgets, and the brake lights now light up for real\n\n👉 Find it in RayOn › Screen › Wallpaper, and RayOn › Voice
-notes_fr=✨ Les nouveautés de RayOn\n\n🖼️ Plus de 80 nouveaux fonds d'écran : dessins animés pour enfants, plages, montagnes, espace…\n📱 Votre propre photo en fond d'écran : scannez, choisissez, c'est fait !\n🎙️ Choisissez la voix de l'assistant : féminine ou masculine\n🚗 Voiture 3D : ne cache plus le menu Wi-Fi ni vos widgets, et les feux stop s'allument pour de vrai\n\n👉 Dans RayOn › Écran › Fond d'écran, et RayOn › Voix
-notes_ar=✨ الجديد في RayOn\n\n🖼️ أكثر من 80 خلفية جديدة: رسوم متحركة للأطفال، شواطئ، جبال، فضاء…\n📱 صورتك الخاصة كخلفية: امسح الرمز، اختر الصورة، وانتهى!\n🎙️ اختر صوت المساعد: نسائي أو رجالي\n🚗 السيارة ثلاثية الأبعاد: لم تعد تغطي قائمة Wi-Fi ولا أدواتك، وأضواء الفرامل تضيء فعلًا\n\n👉 في RayOn › الشاشة › الخلفية، و RayOn › الأوامر الصوتية
-sig=MEUCIHgTt6tbPXytH8JjGNNAJO4UASvrSZN+A0yx5BUS+1hCAiEAwcn0SoeojomNY2wucPc4xa2mI4E2jT8hf2zIXo1sedA=
+version_code=132
+version_name=0.43.7
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.7.apk
+sha256=49e07b4dd5cc3c9f969b81b7921bae859b57c140d817180126b9d2767798fd17
+size=9407877
+published=2026-12-05T22:28:16Z
+notes_en=▶️ YouTube installs by itself: no ads, small window on the home screen (tap it to enlarge, ✕ to close)\n✨ Brand-new RayOn popups\n⬇️ Updates in one tap, with a progress bar\n🖼️ New wallpapers show up as soon as you open the page
+notes_fr=▶️ YouTube s'installe tout seul : sans pub, en petite fenêtre sur l'accueil (touchez pour agrandir, ✕ pour fermer)\n✨ Nouvelles fenêtres RayOn\n⬇️ Mise à jour en un seul geste, avec barre de progression\n🖼️ Les nouveaux fonds d'écran apparaissent dès l'ouverture de la page
+notes_ar=▶️ يتم تثبيت YouTube تلقائياً: بدون إعلانات، في نافذة صغيرة على الشاشة الرئيسية (اضغط للتكبير، ✕ للإغلاق)\n✨ نوافذ RayOn جديدة\n⬇️ التحديث بلمسة واحدة مع شريط التقدم\n🖼️ تظهر الخلفيات الجديدة فور فتح الصفحة
+extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2/base.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.14.43/base.apk|c3c511a470753233e185734a5267b74bf263e6c6917489e863c69fef3635fdaf|167405550
+sig=MEQCICBiSarK+Jlvu76mToeAQKQ/r4HK0/aaSetDwDnlUXyuAiB+mitT7ShrM6kdTSg2s56yq0hvRUi8zX3otZ3RvRRAdQ==
