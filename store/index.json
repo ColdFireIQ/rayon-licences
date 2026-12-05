@@ -1,5 +1,5 @@
 {
-    "version":  58,
+    "version":  59,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -197,22 +197,6 @@
                      "size":  42150206,
                      "icon":  "icons/com.gps.navigation.maps.route.directions.png",
                      "icon_sha256":  "8a35651bb09b675aa64dacbbdaee9e1734f9ed4895ec8f453787ebba7a7d7e54"
-                 },
-                 {
-                     "package":  "com.hexputilities.youtubelite",
-                     "title":  {
-                                   "en":  "YouTube Lite"
-                               },
-                     "summary":  {
-
-                                 },
-                     "version_code":  2,
-                     "version_name":  "1.1",
-                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.hexputilities.youtubelite/1.1/base.apk",
-                     "sha256":  "eb277931eb330be0ce25f70b688012361f3fbc581cf4de5760981dddac5e25f0",
-                     "size":  1124342,
-                     "icon":  "icons/com.hexputilities.youtubelite.png",
-                     "icon_sha256":  "cb104ff4631c17aa252485b29e7ea25d9a0f43519cdc0d22a26ebc06595f81db"
                  },
                  {
                      "package":  "com.ilv.vradio",
