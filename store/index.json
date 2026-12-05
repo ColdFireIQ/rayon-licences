@@ -1,5 +1,5 @@
 {
-    "version":  55,
+    "version":  56,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -289,20 +289,6 @@
                      "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.touchtype.swiftkey/9.10.29.19/base.apk",
                      "sha256":  "6c387f16c44e580494f6acfaec94cedca7630950d8935b209e16de04175f104f",
                      "size":  67946121
-                 },
-                 {
-                     "package":  "com.ytv.pronew",
-                     "title":  {
-                                   "en":  "YTV PRO"
-                               },
-                     "summary":  {
-
-                                 },
-                     "version_code":  15,
-                     "version_name":  "12.0",
-                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.ytv.pronew/12.0/base.apk",
-                     "sha256":  "3e068331eb78cb13fca5b3bf70a00f951c60be4fae460112bdc1c6c34479e8b7",
-                     "size":  9123568
                  },
                  {
                      "package":  "com.zhiliaoapp.musically.go",
