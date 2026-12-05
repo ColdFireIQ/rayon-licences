@@ -2,9 +2,9 @@
 format=1
 kind=wallpapers
 app=dev.coldfire.rayon
-version=3
+version=5
 index=index.json
-index_sha256=30b193307a5d2add5ce5e2a9e7fceee193b0f35fc5b3af6612e1ac19904bfbb9
-index_size=73787
-issued=2026-12-04T10:01:31Z
-sig=MEYCIQCBLd43eOwhzCvMCUyXoHGLkco2HJH/JeTVCYlV58UQbAIhAKW73mC7RosTkfOgTspNfUlkC4onKHwRDKFmAtCnXoUa
+index_sha256=95394f4ef63fb1ecebce91ed27f28d4fd14fba9417205daf3e164106f6a3817e
+index_size=77443
+issued=2026-12-05T22:11:30Z
+sig=MEQCIHTOArlO0Wd8saCu31VX10KK+4+l5NRt6KSYEUs68Fg3AiB+tdXoAuCTO1iA4kNGITN4el5kSu/gBIgcRbBzWtCqmg==

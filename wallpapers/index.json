@@ -1,7 +1,7 @@
 {
  "format": 2,
- "version": 3,
- "updated": "2026-12-04T10:01:30Z",
+ "version": 5,
+ "updated": "2026-12-05T22:11:11Z",
  "categories": [
   {
    "id": "kids",
@@ -618,6 +618,130 @@
    "licence": "RayOn original (own work)",
    "author": "ColdFire / RayOn",
    "source": "wallpapers/tools/make_kids.py"
+  },
+  {
+   "id": "kids_corgi_doghouse",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Corgi in its doghouse",
+    "fr": "Corgi dans sa niche",
+    "ar": "كلب كورجي في بيته"
+   },
+   "thumb": "thumbs/kids_corgi_doghouse.jpg",
+   "thumb_sha256": "b3215669b88d400f0751c97971f1b55b4c9407e1adf683f6df7839172d619410",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_corgi_doghouse.jpg",
+     "size": 172258,
+     "sha256": "9f5f217341f0ef4c7af9c8cc46a7a5d749efd825a7e6ce7d9ae639ed5e4c87d4"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_corgi_doghouse.jpg",
+     "size": 289677,
+     "sha256": "30ff46578f39e05a042c562e944bc5a6c1b9ed3a53e2f36d3081f8bbe77c0746"
+    }
+   ],
+   "licence": "provided by owner (ColdFire)",
+   "author": "ColdFire (owner)",
+   "source": "WhatsApp IMG-20261204-WA0008.jpg, 1080x607, sent by the owner"
+  },
+  {
+   "id": "kids_whale_astronaut",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Whale in space",
+    "fr": "Baleine dans l'espace",
+    "ar": "حوت في الفضاء"
+   },
+   "thumb": "thumbs/kids_whale_astronaut.jpg",
+   "thumb_sha256": "1ce0612685e8f0aacdd0608679db4f0615c70726130d0f7e671a2fe28626e6c7",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_whale_astronaut.jpg",
+     "size": 93436,
+     "sha256": "660c20596d9a877e6e4a58cfd9a2a43f558443ee146981a29fb95f86ce8442b9"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_whale_astronaut.jpg",
+     "size": 156686,
+     "sha256": "25c07fbaf8fe7394638934f2e9f64ffd7c5e1effd5a718d548d0a3669c8d5185"
+    }
+   ],
+   "licence": "provided by owner (ColdFire)",
+   "author": "ColdFire (owner)",
+   "source": "WhatsApp VID-20261204-WA0022.mp4 (frame at 0.6 s), 640x360, sent by the owner"
+  },
+  {
+   "id": "kids_chick_eggshell",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Little chick",
+    "fr": "Petit poussin",
+    "ar": "كتكوت صغير"
+   },
+   "thumb": "thumbs/kids_chick_eggshell.jpg",
+   "thumb_sha256": "70ed56eadabde725b691d9bd513c023dc8c932d349a603a8c0e7afbf03c3aef3",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_chick_eggshell.jpg",
+     "size": 172145,
+     "sha256": "745a54ecb1621436b1789b1cd5b9602f8a0119c6ed9970b22ed063c192daf1de"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_chick_eggshell.jpg",
+     "size": 268295,
+     "sha256": "405284031be58e746d9aa00ba1fb235f72df414ce9a947fb721e6474d52cc78d"
+    }
+   ],
+   "licence": "provided by owner (ColdFire)",
+   "author": "ColdFire (owner)",
+   "source": "WhatsApp IMG-20261204-WA0009.jpg, 1080x607, sent by the owner"
+  },
+  {
+   "id": "kids_cat_box",
+   "version": 1,
+   "category": "kids",
+   "title": {
+    "en": "Cat in a box",
+    "fr": "Chat dans sa boîte",
+    "ar": "قط في صندوق"
+   },
+   "thumb": "thumbs/kids_cat_box.jpg",
+   "thumb_sha256": "a95924472b5c5a6cf9d67ec3657a78f7921f3ec44a903a555f2327b2e0aacc26",
+   "files": [
+    {
+     "w": 1920,
+     "h": 1080,
+     "file": "images/1920x1080/kids_cat_box.jpg",
+     "size": 134656,
+     "sha256": "09fa75b0b31bb9f33325017e679d8e8452932046a4149aa2edeb0b26b9b9d5bf"
+    },
+    {
+     "w": 2560,
+     "h": 1600,
+     "file": "images/2560x1600/kids_cat_box.jpg",
+     "size": 226127,
+     "sha256": "6a3c8c3b52299dae797c3abbdb35a06d21c7e8b800d358f4745920be7ac6e52f"
+    }
+   ],
+   "licence": "provided by owner (ColdFire)",
+   "author": "ColdFire (owner)",
+   "source": "WhatsApp IMG-20261204-WA0010.jpg, 1080x607, sent by the owner"
   },
   {
    "id": "beach_crete_bay",
