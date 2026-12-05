@@ -1,0 +1,17 @@
+# RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
+# rsig=MEYCIQD3JiI7LdeLKo+DZWCTaBUpdihLd80rBkMZ8z2W0gb6TQIhAPxn6hlXvgnQy8b5QNl3BTD0AcIyc3arXTEZvc5hV85r
+format=1
+kind=update
+app=dev.coldfire.rayon
+version_code=129
+version_name=0.43.4
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.4.apk
+sha256=29277deede67744f6527a095aa573b263f6b3495bad6d09bbb287b76db48ccdd
+size=9405317
+published=2026-12-05T21:51:28Z
+notes_en=✨ Brand-new RayOn popups\n▶️ YouTube + microG install by themselves after this update
+notes_fr=✨ Nouvelles fenêtres RayOn\n▶️ YouTube + microG s'installent tout seuls après cette mise à jour
+notes_ar=✨ نوافذ RayOn جديدة\n▶️ يتم تثبيت YouTube و microG تلقائياً بعد هذا التحديث
+car=18220700
+extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2/base.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.14.43/base.apk|c3c511a470753233e185734a5267b74bf263e6c6917489e863c69fef3635fdaf|167405550
+sig=MEUCIQDwy1BLSdUMwoqfCVNTxyrCrsAeWYrcqPrTRIUfEnZ7bgIgTSwsvVZ0+tRosElH2dweofvCDb+jDynvY3RKiqMkV7s=
