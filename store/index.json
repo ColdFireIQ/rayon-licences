@@ -1,5 +1,5 @@
 {
-    "version":  63,
+    "version":  64,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -640,6 +640,22 @@
                      "size":  66304081,
                      "icon":  "icons/app.revanced.android.apps.youtube.music.png",
                      "icon_sha256":  "91caa80750dd2238a47dcc3f53bb6aeadd7057b7879dbc1b0a7c26301292d9cb"
+                 },
+                 {
+                     "package":  "xyz.netfly",
+                     "title":  {
+                                   "en":  "NETFLY"
+                               },
+                     "summary":  {
+
+                                 },
+                     "version_code":  1,
+                     "version_name":  "2.4.0",
+                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/xyz.netfly/2.4.0/base.apk",
+                     "sha256":  "7d67c9ca5636c9b11c20542537da1e9e53967b6c29b0b068e332733d3095f82c",
+                     "size":  60658121,
+                     "icon":  "icons/xyz.netfly.png",
+                     "icon_sha256":  "3e474dfc1c5965e8fb2dd478601613505a269aec8dc84cd44bfe42f1321e3793"
                  }
              ]
 }
