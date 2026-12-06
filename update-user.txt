@@ -1,15 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIC12xmDziWUThB8pEq0eDVOYqdzn8aGhHy9Wn0iVtM9wAiEAo4QIR+AK4YRJad2kSurgjHMn46cLV1bHELXLlO6JHs4=
+# rsig=MEQCIEg3nip3vQcUnvRfJDsT6FrKku9pkgL2sL0eBrG/XRceAiAXWE7NPnXUBATUjharxL+l6tZmK7Sw6igJz9qMoadQ0A==
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=123
-version_name=0.42.27
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.42.27.apk
-sha256=7dea0eb88794008f2f5daca5f7e03c6c8057536bd630f292c11841402845e6c8
-size=15040116
-published=2026-12-02T07:32:44Z
-notes_en=3D car: real headlights and brake lights, tap a window or the sunroof to open it. Ambient lighting by voice: colours, brightness, breathing, two-colour and linked to driving. Fixes.
-notes_fr=Voiture 3D : vrais phares et feux stop, touchez une vitre ou le toit ouvrant pour l'ouvrir. Éclairage d'ambiance à la voix : couleurs, luminosité, respiration, deux couleurs et lié à la conduite. Corrections.
-notes_ar=السيارة ثلاثية الأبعاد: المصابيح وأضواء الفرامل الحقيقية، المس نافذة أو فتحة السقف لفتحها. الإضاءة المحيطة بالصوت: الألوان والسطوع والتنفس واللونين والمرتبطة بالقيادة. إصلاحات.
-sig=MEYCIQDq+QqoGM+TTyUYPQj7KJlpelrK0eY8A1xhYfhUrf8j7wIhANVHomfQH2/gvHaBzriy5lTlc64zAD/xpKs7YPu+b2z1
+version_code=133
+version_name=0.43.8
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.43.8.apk
+sha256=9c3427a662fe5b68382b74a1a31b37c4755df9f75f9e893c23fc3fcc8f0bdd1f
+size=15270235
+published=2026-12-06T14:32:13Z
+notes_en=Starray fixes: wallpapers, language after restart, Arabic (Latin digits, full translation), Bluetooth drops, clock, factory voice off, 3D car. Installs YouTube and microG.
+notes_fr=Corrections Starray : fonds d'écran, langue après redémarrage, arabe (chiffres latins, traduction complète), coupures Bluetooth, horloge, assistant vocal d'usine coupé, voiture 3D. Installe YouTube et microG.
+notes_ar=إصلاحات Starray: الخلفيات، اللغة بعد إعادة التشغيل، العربية (أرقام لاتينية وترجمة كاملة)، انقطاع البلوتوث، الساعة، إيقاف المساعد الصوتي للمصنع، السيارة ثلاثية الأبعاد. يثبّت YouTube وmicroG.
+extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934|250932004;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.26.46/app.revanced.android.youtube.apk|330ce68d04d23be709b0245c5193e38a5e4274ef717ae290adf082dc0fbd9a7c|174738154|1555445184
+sig=MEQCIQDwXp+VhnEY6vLb757rk6XrpR6EZvusPgZnGozAl1flZgIfTFfBKd/UAoJP9a3F0ntAfmdlQTYS/G9OIvHZpT79pw==
