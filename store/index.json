@@ -1,5 +1,5 @@
 {
-    "version":  62,
+    "version":  63,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -620,6 +620,26 @@
                                ],
                      "icon":  "icons/com.waze.png",
                      "icon_sha256":  "b396f720a7eac6d988e7ef38efcb49028e9d99c54598d7033dc6fe8f2279dfd9"
+                 },
+                 {
+                     "package":  "app.revanced.android.apps.youtube.music",
+                     "title":  {
+                                   "en":  "YouTube Music",
+                                   "fr":  "YouTube Music",
+                                   "ar":  "YouTube Music"
+                               },
+                     "summary":  {
+                                     "en":  "No ads, keeps playing in the background. Sign in with a Google account. Needs microG.",
+                                     "fr":  "Sans pub, continue de jouer en arrière-plan. Connexion avec un compte Google. Nécessite microG.",
+                                     "ar":  "بدون إعلانات، يستمر بالتشغيل في الخلفية. يتطلب تسجيل الدخول بحساب Google و microG."
+                                 },
+                     "version_code":  84054240,
+                     "version_name":  "8.40.54",
+                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.apps.youtube.music/8.40.54/ytmusic-revanced.apk",
+                     "sha256":  "8928f81429a26d04abb0145b2ce61f8d84332538c623b0bfd0bce7021f87713d",
+                     "size":  66304081,
+                     "icon":  "icons/app.revanced.android.apps.youtube.music.png",
+                     "icon_sha256":  "91caa80750dd2238a47dcc3f53bb6aeadd7057b7879dbc1b0a7c26301292d9cb"
                  }
              ]
 }
