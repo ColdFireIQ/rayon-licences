@@ -1,16 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIDILcf877XbIaK0OS3A/6bHLLynSh9cqnxnuOzT0vSLaAiEAnP/KbXQhvtqIDcQmGVN/kxSsgD24ShoQr0zg1gJBbP8=
+# rsig=MEUCIG/f+XhxNC1nB5Z/0KhU8L3LZpvy15KksURA6ApAvpw9AiEAvGWn1FN6T4amQpSJZx6b5x9aXw0oxLUSG+rCull6eO4=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=132
-version_name=0.43.7
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.7.apk
-sha256=49e07b4dd5cc3c9f969b81b7921bae859b57c140d817180126b9d2767798fd17
-size=9407877
-published=2026-12-05T22:28:16Z
-notes_en=▶️ YouTube installs by itself: no ads, small window on the home screen (tap it to enlarge, ✕ to close)\n✨ Brand-new RayOn popups\n⬇️ Updates in one tap, with a progress bar\n🖼️ New wallpapers show up as soon as you open the page
-notes_fr=▶️ YouTube s'installe tout seul : sans pub, en petite fenêtre sur l'accueil (touchez pour agrandir, ✕ pour fermer)\n✨ Nouvelles fenêtres RayOn\n⬇️ Mise à jour en un seul geste, avec barre de progression\n🖼️ Les nouveaux fonds d'écran apparaissent dès l'ouverture de la page
-notes_ar=▶️ يتم تثبيت YouTube تلقائياً: بدون إعلانات، في نافذة صغيرة على الشاشة الرئيسية (اضغط للتكبير، ✕ للإغلاق)\n✨ نوافذ RayOn جديدة\n⬇️ التحديث بلمسة واحدة مع شريط التقدم\n🖼️ تظهر الخلفيات الجديدة فور فتح الصفحة
+version_code=134
+version_name=0.43.9
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.9.apk
+sha256=fa3417f0d5d09edfdef2e79a09262daeb26e12f8f19a063b8de7d15b1b5d39cf
+size=9404073
+published=2026-12-14T16:15:18Z
+notes_en=🔒 Safety fix: RayOn no longer locks the car (it could set off the alarm and shut out a key left inside). Unlock still works; lock with your key.\n🪟 Windows no longer lock the car to wake it up
+notes_fr=🔒 Correctif de sécurité : RayOn ne verrouille plus la voiture (cela pouvait déclencher l'alarme et bloquer une clé restée à l'intérieur). Le déverrouillage fonctionne toujours ; verrouillez avec votre clé.\n🪟 Les vitres ne verrouillent plus la voiture pour la réveiller
+notes_ar=🔒 إصلاح أمان: لم يعد RayOn يقفل السيارة (كان قد يشغّل الإنذار ويعطّل مفتاحاً متروكاً داخلها). فتح الأقفال يعمل دائماً؛ اقفل بمفتاحك.\n🪟 النوافذ لم تعد تقفل السيارة لإيقاظها
 extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2/base.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.14.43/base.apk|c3c511a470753233e185734a5267b74bf263e6c6917489e863c69fef3635fdaf|167405550
-sig=MEQCICBiSarK+Jlvu76mToeAQKQ/r4HK0/aaSetDwDnlUXyuAiB+mitT7ShrM6kdTSg2s56yq0hvRUi8zX3otZ3RvRRAdQ==
+sig=MEQCIH3EzQCHMgU9eYU9FHHQjn0b6ozuFM7B+8L+95I2OxpvAiAZzs+f13ScWZYlIVnAY/vF9faI0/fz3LlDjwqEerSChQ==
