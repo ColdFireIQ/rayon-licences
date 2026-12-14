@@ -1,16 +1,17 @@
-# RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCIG/f+XhxNC1nB5Z/0KhU8L3LZpvy15KksURA6ApAvpw9AiEAvGWn1FN6T4amQpSJZx6b5x9aXw0oxLUSG+rCull6eO4=
+# RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
+# rsig=MEUCIAbWeCLj6VbY7/jqG2RiKqHRr6NW3jsiu5rJ0EHQ3bxtAiEA54zv+Qt3owzVHkHp/H30IX7lK8nj1bKepnZ6pm4VbCc=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=134
-version_name=0.43.9
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.43.9.apk
-sha256=fa3417f0d5d09edfdef2e79a09262daeb26e12f8f19a063b8de7d15b1b5d39cf
-size=9404073
-published=2026-12-14T16:15:18Z
-notes_en=🔒 Safety fix: RayOn no longer locks the car (it could set off the alarm and shut out a key left inside). Unlock still works; lock with your key.\n🪟 Windows no longer lock the car to wake it up
-notes_fr=🔒 Correctif de sécurité : RayOn ne verrouille plus la voiture (cela pouvait déclencher l'alarme et bloquer une clé restée à l'intérieur). Le déverrouillage fonctionne toujours ; verrouillez avec votre clé.\n🪟 Les vitres ne verrouillent plus la voiture pour la réveiller
-notes_ar=🔒 إصلاح أمان: لم يعد RayOn يقفل السيارة (كان قد يشغّل الإنذار ويعطّل مفتاحاً متروكاً داخلها). فتح الأقفال يعمل دائماً؛ اقفل بمفتاحك.\n🪟 النوافذ لم تعد تقفل السيارة لإيقاظها
-extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2/base.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.14.43/base.apk|c3c511a470753233e185734a5267b74bf263e6c6917489e863c69fef3635fdaf|167405550
-sig=MEQCIH3EzQCHMgU9eYU9FHHQjn0b6ozuFM7B+8L+95I2OxpvAiAZzs+f13ScWZYlIVnAY/vF9faI0/fz3LlDjwqEerSChQ==
+version_code=135
+version_name=0.44.0
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.44.0.apk
+sha256=47b9b7ebf8ec44cc2f70f8a24f4a3e543ef0d3311d899c8b1d281e1da7d6234a
+size=9416708
+published=2026-12-14T17:04:51Z
+notes_en=🔄 From now on, updates install by themselves while the car is parked: no more taps\n🚗 3D car, clock and voice set up automatically\n▶️ Latest YouTube (no ads) installs by itself\n🖼️ Wallpapers repair themselves\n🔒 RayOn no longer locks the Coolray (could set off the alarm with the key inside): lock with your key
+notes_fr=🔄 Désormais, les mises à jour s'installent toutes seules quand la voiture est garée : plus besoin de toucher\n🚗 Voiture 3D, horloge et voix réglées automatiquement\n▶️ Le dernier YouTube (sans pub) s'installe tout seul\n🖼️ Les fonds d'écran se réparent tout seuls\n🔒 RayOn ne verrouille plus la Coolray (risque d'alarme avec la clé à l'intérieur) : verrouillez avec votre clé
+notes_ar=🔄 من الآن، تُثبَّت التحديثات تلقائياً عندما تكون السيارة متوقفة: دون أي لمسة\n🚗 ضبط السيارة ثلاثية الأبعاد والساعة والصوت تلقائياً\n▶️ يُثبَّت أحدث YouTube (بدون إعلانات) تلقائياً\n🖼️ الخلفيات تصلح نفسها\n🔒 لم يعد RayOn يقفل Coolray (قد يشغّل الإنذار والمفتاح بالداخل): اقفل بمفتاحك
+extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934|250932004;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.26.46/app.revanced.android.youtube.apk|330ce68d04d23be709b0245c5193e38a5e4274ef717ae290adf082dc0fbd9a7c|174738154|1555445184
+auto=1
+sig=MEUCIEfs9sjikt/Q4gz4ltXH7jr0LErvc0Ryuj/I1CRsYWg6AiEAyX+m9wUeIZ23P44HCpJZJgVJJ967KgZ7sKVYgPInmWc=
