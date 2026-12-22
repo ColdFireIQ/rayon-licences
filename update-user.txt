@@ -1,17 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEQCIAzrmdjdchPz9mpp9h2+44AqYCuoWNts0orP63/eFIvKAiADLunWoHCoY9+yG+vQUGTVFeztUQfZK3Klo4224UfIjw==
+# rsig=MEUCIAztKUlMvshaAzZNQJ6RyhH0LOgdijbXKg7k1/xHXdWBAiEAxVKFuhYkumJFXOzI/E1jQe1j6JBuTYcIcghFhFcyjq0=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=135
-version_name=0.44.0
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.44.0.apk
-sha256=f33844bc24245d09ea92fa2201e192bbe591b938cf7ebdc3e115c5f15d5d4c38
-size=15270235
-published=2026-12-14T17:05:23Z
-notes_en=🔄 From now on, updates install by themselves while the car is parked: no more taps\n🚗 3D car, clock and voice set up automatically\n▶️ Latest YouTube (no ads) installs by itself\n🖼️ Wallpapers repair themselves\n🔒 RayOn no longer locks the Coolray (could set off the alarm with the key inside): lock with your key
-notes_fr=🔄 Désormais, les mises à jour s'installent toutes seules quand la voiture est garée : plus besoin de toucher\n🚗 Voiture 3D, horloge et voix réglées automatiquement\n▶️ Le dernier YouTube (sans pub) s'installe tout seul\n🖼️ Les fonds d'écran se réparent tout seuls\n🔒 RayOn ne verrouille plus la Coolray (risque d'alarme avec la clé à l'intérieur) : verrouillez avec votre clé
-notes_ar=🔄 من الآن، تُثبَّت التحديثات تلقائياً عندما تكون السيارة متوقفة: دون أي لمسة\n🚗 ضبط السيارة ثلاثية الأبعاد والساعة والصوت تلقائياً\n▶️ يُثبَّت أحدث YouTube (بدون إعلانات) تلقائياً\n🖼️ الخلفيات تصلح نفسها\n🔒 لم يعد RayOn يقفل Coolray (قد يشغّل الإنذار والمفتاح بالداخل): اقفل بمفتاحك
-extras=app.revanced.android.gms|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.gms/0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk|62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65|105561934|250932004;app.revanced.android.youtube|https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/app.revanced.android.youtube/20.26.46/app.revanced.android.youtube.apk|330ce68d04d23be709b0245c5193e38a5e4274ef717ae290adf082dc0fbd9a7c|174738154|1555445184
+version_code=136
+version_name=0.44.1
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.44.1.apk
+sha256=9a114afed0e4724ae1f3d403388455d500bd234fc142f704aecdd488e9dbe003
+size=15282635
+published=2026-12-22T19:38:09Z
+notes_en=Two new home-screen card designs: Horizon and Top view. Pick them under Screen -> Card design.
+notes_fr=Deux nouveaux styles de carte d'accueil : Horizon et Vue de dessus. A choisir dans Ecran -> Style de carte.
+notes_ar=تصميمان جديدان لبطاقة الشاشة الرئيسية: الأفق ومن الأعلى. اخترهما من الشاشة -> تصميم البطاقة.
 auto=1
-sig=MEYCIQCGyw+b+K3dOOvsMVHdUmzS0QlbU57kh0hyYYKT/7kKJwIhAN10Fb19RmDua/nOQUyWDQXVJog1S/UP1l9P1TrUTliM
+sig=MEQCIF5d8sejaWiBYJXepIz5l0H85tOk9CNC0mlCNFCTOzMXAiAyYSPDnMtFSUNS3YU0DpjcpBEIQFbgUwXb/AOMJuepbQ==
