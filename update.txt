@@ -1,16 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEYCIQCl5+L+8zE7OH+YXbvjSjQVbfDbBAsGCOdR9OwFPZ7f/QIhALoaI9XJ/kkDkgCVZgzR/pTrZV5EFo12N3VorPSZbsaE
+# rsig=MEUCIQCBrg21MzW8YubQN+6q66lXyRZ+j0mpaUExNvKXTmN/nQIgC/6MMQJEYYmm0fRIz/P0q7RQ1OXKKD6d0MvkySyz/M8=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=137
-version_name=0.44.2
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.44.2.apk
-sha256=a70328f5d0975cebc84419565b9ba76bb1ed16784193f54bfc5146876235e601
-size=9430116
-published=2026-12-24T19:36:40Z
-notes_en=Online voice, Remote assistance and check-ins now also work on phone networks that blocked our server, and recover by themselves when you change network.
-notes_fr=La voix en ligne et l'assistance à distance fonctionnent aussi sur les réseaux mobiles qui bloquaient notre serveur, et repartent seules quand vous changez de réseau.
-notes_ar=الصوت عبر الإنترنت والمساعدة عن بعد يعملان الآن أيضا على شبكات الهاتف التي كانت تحجب خادمنا.
+version_code=138
+version_name=0.44.3
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.44.3.apk
+sha256=5dfaccac4ce06da62be23e878ff597aa21fd934e5a1dee921b58f8b762dac30f
+size=9430556
+published=2026-12-24T23:26:44Z
+notes_en=Fixes a crash on the home screen and a problem with the translations, and lines up the Arabic text on the home cards.
+notes_fr=Corrige un plantage sur l'écran d'accueil et un problème de traduction, et aligne le texte arabe sur les cartes d'accueil.
+notes_ar=إصلاح توقف مفاجئ في الشاشة الرئيسية ومشكلة في الترجمة، ومحاذاة النص العربي في بطاقات الشاشة الرئيسية.
 auto=1
-sig=MEQCIAFtFicpIUUYmIxwY/WTX8C3ADXOhoPjRBjbxD3GwNAeAiBhcHxGNVeTURQxcAh96nh4V61LAlNHGZgK6QLnMhiQYw==
+sig=MEUCIDPkn4xq4PsXRPQyTF2/bTrZuiy8ztgnbw+e6RviafSmAiEA4EuTRR6+qDzo6nRXRRRbM8HunUdGIXghuFib7yWQiJ8=
