@@ -1,15 +1,15 @@
 # RayOn update notice. Signed: editing any line breaks it. Nothing installs without a tap.
-# rsig=MEUCID7ddkUJyWHPobEx6cam78c8Fr5lqk3TYgaXhAz/rtmCAiEA5DP7kJkW4jLDbf1GIOFTE7lTx/OtLjbwBJHsT+dQvaE=
+# rsig=MEYCIQDitd9eR/fg99h24e6ToDZY4tPN6a0YviZIDIzeQMYqzAIhAMcTDq15eoKEq+f9FkIf16zb5DYq63mrBzn1TAqmX+2F
 format=1
 kind=update
 app=dev.coldfire.rayon.remote
-version_code=31
-version_name=0.12.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.remote-0.12.1.apk
-sha256=ef84aac899de7e52799013486d0455cc940468db6d5f4fc5458c88224e61aa11
-size=6257130
-published=2026-12-24T19:45:45Z
-notes_en=Remote help now also works on phone networks that blocked our server.
-notes_fr=L'aide à distance fonctionne aussi sur les réseaux mobiles qui bloquaient notre serveur.
-notes_ar=المساعدة عن بعد تعمل الآن أيضا على شبكات الهاتف التي كانت تحجب خادمنا.
-sig=MEUCIQD8Hm/Z5GTXXtGCfTADxvFOP4JHlPhwmaLi+dnHjFVFUQIgW1b9m6ETnAn65Kjzf/aFoFwaGxC+P/2H3cDXzV9eOMI=
+version_code=32
+version_name=0.13.0
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.remote-0.13.0.apk
+sha256=74ead3c54d130ae426ff7f1823d97ce4d6581f18a131c73d3211d46b0a8d0080
+size=6257694
+published=2026-12-24T23:26:58Z
+notes_en=By voice you can now open or close one window, not only all of them.
+notes_fr=Par la voix, vous pouvez maintenant ouvrir ou fermer une seule vitre, pas seulement toutes.
+notes_ar=يمكنك الآن بالصوت فتح أو إغلاق نافذة واحدة، وليس كل النوافذ فقط.
+sig=MEUCIQCgo1B/1fEu8D6osiHW3NKXk3yByde8pJJHVGLe/hTqJgIgGlsvrsh6OLOUhtI42C0Req7fokwHG1A8QRbJDv+lyC8=
