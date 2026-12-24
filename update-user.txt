@@ -1,16 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEUCIAztKUlMvshaAzZNQJ6RyhH0LOgdijbXKg7k1/xHXdWBAiEAxVKFuhYkumJFXOzI/E1jQe1j6JBuTYcIcghFhFcyjq0=
+# rsig=MEUCIQDHtCaeV1S9jjTk/VPBLLpNQpV/+v647OygBn31E5MoNAIgAxoJcgrcoiTVk6n2rF4pwCJk3q4UxGDzfV/5LWOIEO4=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=136
-version_name=0.44.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.44.1.apk
-sha256=9a114afed0e4724ae1f3d403388455d500bd234fc142f704aecdd488e9dbe003
+version_code=137
+version_name=0.44.2
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-user-0.44.2.apk
+sha256=b17e0570e15fb6204ada24b7fe1d3392044ee2acf06972627e0b9f6b642ce51b
 size=15282635
-published=2026-12-22T19:38:09Z
-notes_en=Two new home-screen card designs: Horizon and Top view. Pick them under Screen -> Card design.
-notes_fr=Deux nouveaux styles de carte d'accueil : Horizon et Vue de dessus. A choisir dans Ecran -> Style de carte.
-notes_ar=تصميمان جديدان لبطاقة الشاشة الرئيسية: الأفق ومن الأعلى. اخترهما من الشاشة -> تصميم البطاقة.
+published=2026-12-24T19:36:47Z
+notes_en=Online voice, Remote assistance and check-ins now also work on phone networks that blocked our server, and recover by themselves when you change network.
+notes_fr=La voix en ligne et l'assistance à distance fonctionnent aussi sur les réseaux mobiles qui bloquaient notre serveur, et repartent seules quand vous changez de réseau.
+notes_ar=الصوت عبر الإنترنت والمساعدة عن بعد يعملان الآن أيضا على شبكات الهاتف التي كانت تحجب خادمنا.
 auto=1
-sig=MEQCIF5d8sejaWiBYJXepIz5l0H85tOk9CNC0mlCNFCTOzMXAiAyYSPDnMtFSUNS3YU0DpjcpBEIQFbgUwXb/AOMJuepbQ==
+sig=MEUCIGWtFrokda6K7wsaFzDg79vlEXsixEQNuk9BEr+7wAu7AiEArmajRh8gQM97PNn8RSse3OsIiPxBwQiXtLbUFP5uo4U=
