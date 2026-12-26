@@ -3,7 +3,7 @@ format=1
 kind=owner-reset
 action=garage-pin
 car=18220700
-reset_id=e72b592158086049
-issued=2026-12-26T11:27:00Z
-expires=2027-01-02T11:27:00Z
-sig=MEUCIQCzBVy35srLUxw+1+tEjHnmcsEHsWWihZjwStY3wcTIHAIgGSTfSWfZd8k9RcnjWug8XQQsDOkppHNnEF27eZwWhvE=
+reset_id=e562391f02aee364
+issued=2026-12-26T15:49:37Z
+expires=2027-01-02T15:49:37Z
+sig=MEUCIQDwytt+KCP3PIgdWClXebl7WRvooFj0bE9wLUd6EZ/3mwIgXN4nFwAKPrXJPufZ5KEHbXJY+JiIctOgVSP3UCydGjs=
