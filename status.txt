@@ -1,8 +1,8 @@
 # RayOn licence status list. Signed: editing any line breaks it. Licence numbers only.
 format=1
 kind=status
-issued=2026-12-26T13:06:54Z
+issued=2026-12-26T13:52:35Z
 revoked=
 extend=
-access=02655ba7:both,18220700:rayon,6e537bf2:both,b9e31bf9:both
-sig=MEYCIQCylT5jfxjGteDMydj/X14HFRgc1xyuIONueMRuhAyi7gIhANXOMncXJ/HPzUEjMdufozm5n1mS864EOKL3luMEfHYM
+access=02655ba7:both,18220700:rayon,56e534a5:both,6e537bf2:both,b9e31bf9:both
+sig=MEUCIQC9/gjsoomDQbfXhbibaSpDQ2WNDpM9IKCVMQyT4Vx/UAIgf160AAkF/bwlwtfTE2Zk3ge8fdZDneMZnszF4CWszu0=
