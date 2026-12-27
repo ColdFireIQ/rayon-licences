@@ -1,16 +1,17 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEUCIQCBrg21MzW8YubQN+6q66lXyRZ+j0mpaUExNvKXTmN/nQIgC/6MMQJEYYmm0fRIz/P0q7RQ1OXKKD6d0MvkySyz/M8=
+# rsig=MEYCIQCxA3LEcTyKn6Crummr8q2ESWizxW2DLv0GEBqA6Y7OZwIhAJCR/o5tTTVJmxo6QHk1O78FLGtQR4ms5mqRR4tPyLCl
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=138
-version_name=0.44.3
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.44.3.apk
-sha256=5dfaccac4ce06da62be23e878ff597aa21fd934e5a1dee921b58f8b762dac30f
-size=9430556
-published=2026-12-24T23:26:44Z
-notes_en=Fixes a crash on the home screen and a problem with the translations, and lines up the Arabic text on the home cards.
-notes_fr=Corrige un plantage sur l'écran d'accueil et un problème de traduction, et aligne le texte arabe sur les cartes d'accueil.
-notes_ar=إصلاح توقف مفاجئ في الشاشة الرئيسية ومشكلة في الترجمة، ومحاذاة النص العربي في بطاقات الشاشة الرئيسية.
+version_code=152
+version_name=0.47.3
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.47.3.apk
+sha256=95c84b6b077340535d4cce138316294aeefb6a2b799352400a9b794e415fc358
+size=9588353
+published=2026-12-27T22:41:05Z
+notes_en=Each setting now shows a live picture of what it does, and the settings pages are clearer.
+notes_fr=Chaque réglage montre maintenant en image ce qu'il fait, et les pages de réglages sont plus claires.
+notes_ar=كل إعداد يعرض الآن صورة حية لما يفعله، وصفحات الإعدادات أوضح.
+extras=dev.coldfire.rayon.cockpit|https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/fef2ba9c0ac4243eac871b8c9c7c23557cf4e1b5/store/apps/dev.coldfire.rayon.cockpit-0.47.3.apk|363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532|4287650|152
 auto=1
-sig=MEUCIDPkn4xq4PsXRPQyTF2/bTrZuiy8ztgnbw+e6RviafSmAiEA4EuTRR6+qDzo6nRXRRRbM8HunUdGIXghuFib7yWQiJ8=
+sig=MEQCIA8v5mnBZ6WnM9R9l1th/Ed5QdK40wch2ujfiGhE9JntAiAWCBFcGBi5hcB6GX0aoiz8wDcfYz/xMuN9ub0f79B8Fg==
