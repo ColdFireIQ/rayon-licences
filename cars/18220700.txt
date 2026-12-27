@@ -1,17 +1,17 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEQCIBg1U+ZyCzEPG8ydcXo8lWOs0XWGJE8JrGuli6876AuOAiAZK9kNS2a3ek3pov24rYemjAZRRTnjoUjrEgP/jNTKZw==
+# rsig=MEQCIFzRYHYzC01pt72MQTlu4+PFfGkl0eopsNj9S/goHsBtAiAYJb0s+fC/+odCWo4k2Ap4BwnbbwGlTR+9STnlhsmbig==
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=136
-version_name=0.44.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-car-18220700-0.44.1.apk
-sha256=b6cdeb8be9bff36a68d05ea85973ec0a5368943391a8027dea6ec49a6eea4d2b
-size=9427184
-published=2026-12-22T18:28:51Z
-notes_en=Two new home-screen card designs: Horizon and Top view. Pick them in Screen, Card design.
-notes_fr=Deux nouveaux styles de carte : Horizon et Vue de dessus. Choisissez-les dans Ecran, Style de la carte.
-notes_ar=تصميمان جديدان للبطاقة: الأفق ومن الأعلى. اخترهما من الشاشة، تصميم البطاقة.
+version_code=150
+version_name=0.47.1
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-car-18220700-0.47.1.apk
+sha256=2e87610b981c4485bba397320a209f65cdbeabefdb729eb114056b7f0d5e812f
+size=9474475
+published=2026-12-27T18:29:52Z
+notes_en=Each setting now shows a live picture of what it does, and the settings pages are clearer.
+notes_fr=Chaque réglage montre maintenant en image ce qu'il fait, et les pages de réglages sont plus claires.
+notes_ar=كل إعداد يعرض الآن صورة حية لما يفعله، وصفحات الإعدادات أوضح.
 car=18220700
 auto=1
-sig=MEUCIQC0GXXXXfWfgHDjpAZhx01MEvVH9p3vCbrVJWIIOD9+NgIgMPtcgY6FZbQ0c3DleJMw5e5VZY4qt0QNcHwd53kKmGA=
+sig=MEQCICcFziYj431MTtPZe1xFe2lFUJOZdDGZqBIKitLWAAaZAiAcHNnj+sw16nlcp97PuwqXRZa8COKekEhRhtWf+hGbFw==
