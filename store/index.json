@@ -1,5 +1,5 @@
 {
-    "version":  64,
+    "version":  65,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -656,6 +656,24 @@
                      "size":  60658121,
                      "icon":  "icons/xyz.netfly.png",
                      "icon_sha256":  "3e474dfc1c5965e8fb2dd478601613505a269aec8dc84cd44bfe42f1321e3793"
+                 },
+                 {
+                     "package":  "com.google.android.apps.maps",
+                     "title":  {
+                                   "en":  "Google Maps",
+                                   "fr":  "Google Maps",
+                                   "ar":  "خرائط Google"
+                               },
+                     "summary":  {
+                                     "en":  "Maps, traffic and turn-by-turn navigation. Works without a Google account.",
+                                     "fr":  "Cartes, trafic et navigation guidée. Fonctionne sans compte Google.",
+                                     "ar":  "خرائط وحركة المرور وملاحة خطوة بخطوة. يعمل بدون حساب Google."
+                                 },
+                     "version_code":  1067267383,
+                     "version_name":  "11.106.0503",
+                     "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.google.android.apps.maps/11.106.0503/maps-11.106.apk",
+                     "sha256":  "88cc6e1833349e31bfec87468a9fb83d16fb99a644377c92d9251045c4346fe3",
+                     "size":  118269591
                  }
              ]
 }
