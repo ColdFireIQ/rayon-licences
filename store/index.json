@@ -1,5 +1,5 @@
 {
-    "version":  67,
+    "version":  68,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -689,11 +689,11 @@
                                      "fr":  "De nouveaux designs pour votre combiné d\u0027instruments : choisissez-en jusqu\u0027à cinq et passez de l\u0027un à l\u0027autre. Nécessite une licence RayOn Cockpit.",
                                      "ar":  "تصاميم جديدة للوحة العدادات: اختر حتى خمسة وبدّل بينها. يتطلب ترخيص RayOn Cockpit."
                                  },
-                     "version_code":  151,
-                     "version_name":  "0.47.2",
-                     "file":  "apps/dev.coldfire.rayon.cockpit-0.47.2.apk",
-                     "sha256":  "dfb9ae24a67de4b33fdf9ed296a320f7cdf9ca954c0722873d351f44df0ba490",
-                     "size":  4282078,
+                     "version_code":  152,
+                     "version_name":  "0.47.3",
+                     "file":  "apps/dev.coldfire.rayon.cockpit-0.47.3.apk",
+                     "sha256":  "363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532",
+                     "size":  4287650,
                      "cars": [ "IHU624G" ],
                      "icon":  "icons/dev.coldfire.rayon.cockpit.png",
                      "icon_sha256":  "f62c2ad1380af14f102ec8ae19020aa292c5cd39c2d7c7ee4d41afd23c5f561e"
