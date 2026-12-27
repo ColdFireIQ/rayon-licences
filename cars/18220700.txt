@@ -1,17 +1,18 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEQCIFzRYHYzC01pt72MQTlu4+PFfGkl0eopsNj9S/goHsBtAiAYJb0s+fC/+odCWo4k2Ap4BwnbbwGlTR+9STnlhsmbig==
+# rsig=MEUCIFjB6FBCjMiMhHoEMp9epNwPunBMEmFBbVCtCPOYw3o6AiEAxUiDtdHEmLRDc13fpkmRKftlaJm1Xe96ZY8CISEBToM=
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=150
-version_name=0.47.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-car-18220700-0.47.1.apk
-sha256=2e87610b981c4485bba397320a209f65cdbeabefdb729eb114056b7f0d5e812f
-size=9474475
-published=2026-12-27T18:29:52Z
+version_code=152
+version_name=0.47.3
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-car-18220700-0.47.3.apk
+sha256=95c84b6b077340535d4cce138316294aeefb6a2b799352400a9b794e415fc358
+size=9588353
+published=2026-12-27T22:23:02Z
 notes_en=Each setting now shows a live picture of what it does, and the settings pages are clearer.
 notes_fr=Chaque réglage montre maintenant en image ce qu'il fait, et les pages de réglages sont plus claires.
 notes_ar=كل إعداد يعرض الآن صورة حية لما يفعله، وصفحات الإعدادات أوضح.
 car=18220700
+extras=dev.coldfire.rayon.cockpit|https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/fef2ba9c0ac4243eac871b8c9c7c23557cf4e1b5/store/apps/dev.coldfire.rayon.cockpit-0.47.3.apk|363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532|4287650|152
 auto=1
-sig=MEQCICcFziYj431MTtPZe1xFe2lFUJOZdDGZqBIKitLWAAaZAiAcHNnj+sw16nlcp97PuwqXRZa8COKekEhRhtWf+hGbFw==
+sig=MEYCIQCZe/zw9so5P4zP8K+E97IWtaVUaaNmjEBHWGcOk6M/wgIhAN+LKRfZzbi/xSdJc5ybPjT+VFmRgCKKjbULMPHuDOlU
