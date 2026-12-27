@@ -1,0 +1,16 @@
+# RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
+# rsig=MEUCIQDaOx4nXsRDnFaF+3RurAfUFtHDLQGt5rFshXtFZuym7AIga8AAGqY39X5TlFp2ONByGGqzF2zx5bivoI66q2ZHVww=
+format=1
+kind=update
+app=dev.coldfire.rayon.cockpit
+version_code=152
+version_name=0.47.3
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.cockpit-0.47.3.apk
+sha256=363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532
+size=4287650
+published=2026-12-27T22:46:56Z
+notes_en=New designs for your instrument cluster.
+notes_fr=De nouveaux designs pour votre cockpit.
+notes_ar=تصاميم جديدة للوحة العدادات.
+auto=1
+sig=MEYCIQDcU+Jsn/G4Tq1P2QrmySkPqRD6pEn3W3gX34VYTrmixAIhAJ7N5KsMRSPU1P/OJykcOMV2MREmSnXyC+q06adJthkd
