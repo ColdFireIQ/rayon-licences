@@ -1,5 +1,5 @@
 {
-    "version":  65,
+    "version":  66,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -673,7 +673,9 @@
                      "version_name":  "11.106.0503",
                      "file":  "https://pub-9cd1a9b54cf349228dce6ec8993a1875.r2.dev/apps/com.google.android.apps.maps/11.106.0503/maps-11.106.apk",
                      "sha256":  "88cc6e1833349e31bfec87468a9fb83d16fb99a644377c92d9251045c4346fe3",
-                     "size":  118269591
+                     "size":  118269591,
+                     "icon":  "icons/com.google.android.apps.maps.png",
+                     "icon_sha256":  "ebd8a4d02aa273fc7ef14b6e8cf3b25dfcee1227de3df2f2c26df8ffa7a4663f"
                  }
              ]
 }
