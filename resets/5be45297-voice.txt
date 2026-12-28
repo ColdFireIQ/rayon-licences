@@ -3,8 +3,8 @@ format=1
 kind=owner-reset
 action=voice-pin
 car=5be45297
-reset_id=e9bfc286b704c933
-issued=2026-12-28T21:47:18Z
-expires=2027-01-27T21:47:18Z
+reset_id=791cf64cc40dccf5
+issued=2026-12-28T22:02:24Z
+expires=2027-01-27T22:02:24Z
 car_key_sha256=7973afee45188051ccc85aedfc680b95a09cae0bc35d2442b89bf6fdd2b0c4e3
-sig=MEQCIGqvryY2SXoIzJh60Rgrhu3dPPHiH4MFgASC1M4w2fHOAiBvNcBRwPPl7W6dgrIdOjFLE0FaxCj6dVQVks0NsgDR6g==
+sig=MEUCICG8DaZ6dWbAMKDJwDNXOV7mGXDed4VO/M+7ls/03Z3yAiEAgt41S96Yk0Tj6jKXzsef6JvR9tNkyEeNkkNh/wnW72U=
