@@ -1,16 +1,16 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEUCIQDaOx4nXsRDnFaF+3RurAfUFtHDLQGt5rFshXtFZuym7AIga8AAGqY39X5TlFp2ONByGGqzF2zx5bivoI66q2ZHVww=
+# rsig=MEUCIFyi9SfuY7CziWBGDmYu/VnPPqIhKyQ4Hmi8iCq+O3tbAiEAv3yZ9yAetgVcbaGE4HnSDCE9AK60hTjBChTOWFBgi4c=
 format=1
 kind=update
 app=dev.coldfire.rayon.cockpit
-version_code=152
-version_name=0.47.3
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.cockpit-0.47.3.apk
-sha256=363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532
-size=4287650
-published=2026-12-27T22:46:56Z
-notes_en=New designs for your instrument cluster.
-notes_fr=De nouveaux designs pour votre cockpit.
-notes_ar=تصاميم جديدة للوحة العدادات.
+version_code=154
+version_name=0.48.1
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon.cockpit-0.48.1.apk
+sha256=f3d8ba2a53271fe16e439bd2525e3285b5066c2acf536bb4bd5844eac66e2cef
+size=4290766
+published=2026-12-30T13:29:03Z
+notes_en=The clock stays right when you change the design.
+notes_fr=L'heure reste juste à chaque changement de design.
+notes_ar=تبقى الساعة صحيحة عند تغيير التصميم.
 auto=1
-sig=MEYCIQDcU+Jsn/G4Tq1P2QrmySkPqRD6pEn3W3gX34VYTrmixAIhAJ7N5KsMRSPU1P/OJykcOMV2MREmSnXyC+q06adJthkd
+sig=MEYCIQCO/EUJHHGibzuVZ1qNOedpkRJ+WIdaUJE6yVeegN7HywIhAKrMLel3n5NauVkKgqPa8dIrdfexvJaG6qs4ughAeNy0
