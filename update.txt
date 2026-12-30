@@ -1,17 +1,17 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEYCIQCxA3LEcTyKn6Crummr8q2ESWizxW2DLv0GEBqA6Y7OZwIhAJCR/o5tTTVJmxo6QHk1O78FLGtQR4ms5mqRR4tPyLCl
+# rsig=MEYCIQDuIYLdQSDxp2EW4LfewX2GYFVcR+g0RL/WVEInvLUf7gIhAIsyBLhEoKhnuawCyKWQ7RIWzak8Ez/IZx6joGNL1OrA
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=152
-version_name=0.47.3
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.47.3.apk
-sha256=95c84b6b077340535d4cce138316294aeefb6a2b799352400a9b794e415fc358
-size=9588353
-published=2026-12-27T22:41:05Z
-notes_en=Each setting now shows a live picture of what it does, and the settings pages are clearer.
-notes_fr=Chaque réglage montre maintenant en image ce qu'il fait, et les pages de réglages sont plus claires.
-notes_ar=كل إعداد يعرض الآن صورة حية لما يفعله، وصفحات الإعدادات أوضح.
-extras=dev.coldfire.rayon.cockpit|https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/fef2ba9c0ac4243eac871b8c9c7c23557cf4e1b5/store/apps/dev.coldfire.rayon.cockpit-0.47.3.apk|363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532|4287650|152
+version_code=154
+version_name=0.48.1
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.48.1.apk
+sha256=db76f46b9664f2726625e5e7e4d9a103c51b50fe4ce2f866bbe3c99f0ae670c8
+size=9615357
+published=2026-12-30T13:29:34Z
+notes_en=With your permission, RayOn support can check the car when something goes wrong.
+notes_fr=Avec votre accord, le support RayOn peut vérifier la voiture en cas de problème.
+notes_ar=بموافقتك، يستطيع دعم RayOn فحص السيارة عند حدوث مشكلة.
+extras=dev.coldfire.rayon.cockpit|https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/f4c860df27783d0c3da95468e29d461d0a37ec90/store/apps/dev.coldfire.rayon.cockpit-0.48.1.apk|f3d8ba2a53271fe16e439bd2525e3285b5066c2acf536bb4bd5844eac66e2cef|4290766|154
 auto=1
-sig=MEQCIA8v5mnBZ6WnM9R9l1th/Ed5QdK40wch2ujfiGhE9JntAiAWCBFcGBi5hcB6GX0aoiz8wDcfYz/xMuN9ub0f79B8Fg==
+sig=MEUCIQCFX2mmUrX5Oz5vCU1Pesbh2C60XjNqFK6KFbJ14K6zkgIgZxFHmEt6DdOVg65oJ5yGoijsBtr2bPY23VL2NvsfkNU=
