@@ -1,5 +1,5 @@
 {
-    "version":  69,
+    "version":  70,
     "apps":  [
                  {
                      "package":  "app.organicmaps",
@@ -655,29 +655,6 @@
                      "icon_sha256":  "ebd8a4d02aa273fc7ef14b6e8cf3b25dfcee1227de3df2f2c26df8ffa7a4663f"
                  },
                  {
-                     "package":  "dev.coldfire.rayon.cockpit",
-                     "title":  {
-                                   "en":  "RayOn Cockpit",
-                                   "fr":  "RayOn Cockpit",
-                                   "ar":  "RayOn Cockpit"
-                               },
-                     "summary":  {
-                                     "en":  "New designs for your instrument cluster: pick up to five and switch between them. Needs a RayOn Cockpit licence.",
-                                     "fr":  "De nouveaux designs pour votre combiné d\u0027instruments : choisissez-en jusqu\u0027à cinq et passez de l\u0027un à l\u0027autre. Nécessite une licence RayOn Cockpit.",
-                                     "ar":  "تصاميم جديدة للوحة العدادات: اختر حتى خمسة وبدّل بينها. يتطلب ترخيص RayOn Cockpit."
-                                 },
-                     "version_code":  152,
-                     "version_name":  "0.47.3",
-                     "file":  "apps/dev.coldfire.rayon.cockpit-0.47.3.apk",
-                     "sha256":  "363d634e7118aee0b4e7611d675b99af8dbb2cc04b9ecc0a933f5103bc889532",
-                     "size":  4287650,
-                     "cars":  [
-                                  "IHU624G"
-                              ],
-                     "icon":  "icons/dev.coldfire.rayon.cockpit.png",
-                     "icon_sha256":  "f62c2ad1380af14f102ec8ae19020aa292c5cd39c2d7c7ee4d41afd23c5f561e"
-                 },
-                 {
                      "package":  "dev.coldfire.rayon.dashcam",
                      "title":  {
                                    "en":  "RayOn Dashcam",
@@ -694,9 +671,32 @@
                      "file":  "apps/dev.coldfire.rayon.dashcam-0.7.0.apk",
                      "sha256":  "0ed2cb65c364c6d271ca1840c8d1973521832f740c1b8ff3934a7680d0c2f274",
                      "size":  249022,
-                     "cars": [ "IHU624G" ],
+                     "cars":  [
+                                  "IHU624G"
+                              ],
                      "icon":  "icons/dev.coldfire.rayon.dashcam.png",
                      "icon_sha256":  "b9f803e092a466a8db670bd6737740d1931132d97819394cc68c1914ea29b25d"
+                 },
+                 {
+                     "package":  "dev.coldfire.rayon.cockpit",
+                     "title":  {
+                                   "en":  "RayOn Cockpit",
+                                   "fr":  "RayOn Cockpit",
+                                   "ar":  "RayOn Cockpit"
+                               },
+                     "summary":  {
+                                     "en":  "New designs for your instrument cluster: pick up to five and switch between them. Needs a RayOn Cockpit licence.",
+                                     "fr":  "De nouveaux designs pour votre combiné d\u0027instruments : choisissez-en jusqu\u0027à cinq et passez de l\u0027un à l\u0027autre. Nécessite une licence RayOn Cockpit.",
+                                     "ar":  "تصاميم جديدة للوحة العدادات: اختر حتى خمسة وبدّل بينها. يتطلب ترخيص RayOn Cockpit."
+                                 },
+                     "version_code":  154,
+                     "version_name":  "0.48.1",
+                     "file":  "apps/dev.coldfire.rayon.cockpit-0.48.1.apk",
+                     "sha256":  "f3d8ba2a53271fe16e439bd2525e3285b5066c2acf536bb4bd5844eac66e2cef",
+                     "size":  4290766,
+                     "cars": [ "IHU624G" ],
+                     "icon":  "icons/dev.coldfire.rayon.cockpit.png",
+                     "icon_sha256":  "f62c2ad1380af14f102ec8ae19020aa292c5cd39c2d7c7ee4d41afd23c5f561e"
                  }
              ]
 }
