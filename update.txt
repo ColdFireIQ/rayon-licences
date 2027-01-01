@@ -1,17 +1,17 @@
 # RayOn update notice. Signed: editing any line breaks it. Installs by itself when parked.
-# rsig=MEYCIQDuIYLdQSDxp2EW4LfewX2GYFVcR+g0RL/WVEInvLUf7gIhAIsyBLhEoKhnuawCyKWQ7RIWzak8Ez/IZx6joGNL1OrA
+# rsig=MEQCIAmixe86W5JOldM10jvKeKDJVnxVTjNZDMZ8uD+oSleqAiBcbYMzHnpQURZZaQI5nDYKYYowbVe38AvjuGbQMBGK1w==
 format=1
 kind=update
 app=dev.coldfire.rayon
-version_code=154
-version_name=0.48.1
-url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.48.1.apk
-sha256=db76f46b9664f2726625e5e7e4d9a103c51b50fe4ce2f866bbe3c99f0ae670c8
+version_code=155
+version_name=0.48.2
+url=https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/main/releases/dev.coldfire.rayon-0.48.2.apk
+sha256=e59fadeeb3b824c7b304f456bdd96774f9297234ee736730c44c9b596626fb21
 size=9615357
-published=2026-12-30T13:29:34Z
-notes_en=With your permission, RayOn support can check the car when something goes wrong.
-notes_fr=Avec votre accord, le support RayOn peut vérifier la voiture en cas de problème.
-notes_ar=بموافقتك، يستطيع دعم RayOn فحص السيارة عند حدوث مشكلة.
-extras=dev.coldfire.rayon.cockpit|https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/f4c860df27783d0c3da95468e29d461d0a37ec90/store/apps/dev.coldfire.rayon.cockpit-0.48.1.apk|f3d8ba2a53271fe16e439bd2525e3285b5066c2acf536bb4bd5844eac66e2cef|4290766|154
+published=2027-01-01T13:37:52Z
+notes_en=RayOn Cockpit now recognizes more clusters.
+notes_fr=RayOn Cockpit reconnaît plus de compteurs.
+notes_ar=أصبح RayOn Cockpit يتعرّف على المزيد من العدادات.
+extras=dev.coldfire.rayon.cockpit|https://raw.githubusercontent.com/ColdFireIQ/rayon-licences/15b81f4220a5ff66a4496f58f0c84d508a72bc3d/store/apps/dev.coldfire.rayon.cockpit-0.48.2.apk|ee2cd0d79bbf1dd145079ac677f9198df4443f82667d2f2791840dc10aa17655|4291250|155
 auto=1
-sig=MEUCIQCFX2mmUrX5Oz5vCU1Pesbh2C60XjNqFK6KFbJ14K6zkgIgZxFHmEt6DdOVg65oJ5yGoijsBtr2bPY23VL2NvsfkNU=
+sig=MEYCIQDnWa5HdNixJRDgutp7pHhy77gibHXNUVIgDBNI4b4SiwIhAJ3Hzc9XQFx1r51qTHp4dYKRJvwwbvKJAamSiI+ddoZn
